@@ -1,0 +1,55 @@
+﻿@model List<Avialedge_Project.Models.Sidebar>
+
+
+<link rel="stylesheet" href="~/css/sidebar.css" />
+
+@{
+    int selectedId = 0;
+    if (ViewBag.SelectedId != null)
+    {
+        selectedId = (int)ViewBag.SelectedId;
+    }
+}
+
+<div class="sidebar-glass p-3 h-100">
+
+    <div class="d-grid mb-4">
+        <a asp-controller="Chatbot" asp-action="Index" asp-route-id="@null" class="btn btn-main rounded-pill shadow-sm py-2">
+            <i class="fas fa-plus me-2"></i> Yeni Sohbet
+        </a>
+    </div>
+
+    <div class="chat-history-list custom-scrollbar">
+        <h6 class="text-uppercase text-muted fw-bold mb-3 sidebar-title">
+            Sohbet Geçmişi
+        </h6>
+
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var session in Model.OrderByDescending(x => x.CreatedAt))
+            {
+                var activeClass = (selectedId == session.Id) ? "active" : "";
+
+                <div class="sidebar-item-container position-relative mb-2">
+                    <a asp-controller="Chatbot" asp-action="Index" asp-route-id="@session.Id" class="sidebar-item @activeClass pe-5">
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-message me-3 chat-icon"></i>
+                            <span class="text-truncate" title="@session.Title">@session.Title</span>
+                        </div>
+                    </a>
+
+                    <button onclick="confirmDelete(@session.Id)" class="btn-delete-chat" type="button">
+                        <i class="fas fa-trash-can"></i>
+                    </button>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="text-center py-4 text-muted small italic">
+                <i class="fas fa-ghost d-block mb-2 opacity-50"></i>
+                Henüz sohbet yok.
+            </div>
+        }
+    </div>
+</div>

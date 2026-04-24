@@ -1,0 +1,71 @@
+﻿@model Avialedge_Project.Models.User
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>Avialedge - Kayıt Ol</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        body {
+            background: #f0f2f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .register-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .btn-success {
+            background: #10a37f;
+            border: none;
+        }
+            /* ChatGPT yeşili tonlarında bir dokunuş */
+            .btn-success:hover {
+                background: #0e8c6d;
+            }
+    </style>
+</head>
+<body>
+    <div class="register-card">
+        <h3 class="text-center mb-4">Yeni Hesap Oluştur</h3>
+        <form asp-action="Register" method="post">
+            <div class="mb-3">
+                <label class="form-label">Ad Soyad</label>
+                <input asp-for="Name" type="text" class="form-control" placeholder="Adınız Soyadınız" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">E-posta</label>
+                <input asp-for="Email" type="email" class="form-control" placeholder="ornek@mail.com" required />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Şifre</label>
+                <input asp-for="Password" type="password" class="form-control" placeholder="••••••" required />
+            </div>
+
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger py-2 text-center" style="font-size: 0.9rem;">
+                    @ViewBag.Error
+                </div>
+            }
+
+            <button type="submit" class="btn btn-success w-100 py-2">Kayıt Ol</button>
+        </form>
+        <div class="text-center mt-3">
+            <small class="text-muted">Zaten hesabın var mı? <a asp-action="Login" class="text-decoration-none">Giriş Yap</a></small>
+        </div>
+    </div>
+</body>
+</html>

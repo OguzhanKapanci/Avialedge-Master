@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avialedge_Project", "Avialedge_Project.csproj", "{54C6884F-E65E-4EE8-8E1A-4D750010CAAB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{54C6884F-E65E-4EE8-8E1A-4D750010CAAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54C6884F-E65E-4EE8-8E1A-4D750010CAAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54C6884F-E65E-4EE8-8E1A-4D750010CAAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54C6884F-E65E-4EE8-8E1A-4D750010CAAB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BBEC45DA-E5C4-49BF-8539-519665677F71}
+	EndGlobalSection
+EndGlobal

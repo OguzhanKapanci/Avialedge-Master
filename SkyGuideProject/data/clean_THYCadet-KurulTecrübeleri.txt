@@ -1,0 +1,975 @@
+
+Kurul mülakatı sırasında sorulabilme ihtimali yüksek olan örnek soru tipleri nelerdir?
+Eğitim Süreci:
+Kendini tanıtır mısın?
+Neden pilotluk?
+Ne ile geldin?
+Nerede oturuyorsun?
+İşim ile alakalı sorular?
+Bir motor bozuk. Diğerinde de yangın var ne yaparsın?
+Takım çalışmasında bulundunuz mu?
+Yabancılarla mı çalışıyorsun?
+İyi pilot özellikleri? Kendini hangisinde geliştirmek istersin?
+DLR nasıldı?
+Seni en çok zorlar eğitimde? (Hem TR hem ENG)
+Kokpitte fire extinguisher nerede?
+İşinde çözdüğün bir problemi anlatır mısın?
+Havacılıkla ilgili nereleri takip ediyorsun
+Sürece nasıl hazırlandın?
+Stresli anını anlatır mısın?
+Kendinde değiştirmeyi istediğin özellik?
+1 kazayı bize 1 dakika içinde anlatır mısın? (ingilizce)
+Sence bu kazada ne eksikti? Uçuş nerden nereyeydi? Emin misin?
+Airbus mı boeing mi hangisi daha yakın geliyor sana?
+Dar gövde geniş gövde farkı?
+Dar gövdenin maksimum kalkış ağırlığı ne kadar?
+Peki dar gövde 75-80 tonsa sence geniş gövde yaklaşık ne kadardır?
+Dar gövde de bu 80 tonun kaç tonu yakıttır sence?
+Atatürk Havalimanı şu an neremizde kalıyor? Emin misin?
+en çok sevdiğin uçak
+pilotlukla seni çeken şey ne
+uçak kazası anlat İng
+flyinn ne tarafta kalıyor?
+beşyol ne tarafta  kalıyor?
+kuzey ne tarafta?
+jetstream akımları. ne kadar yüksekte bu akımlar?
+jet A1 density nedir?
+suyun yoğunluğu? 1 litre kaç kg?
+nautical mile kaç km
+statute mile kaç km
+iyi pilot özellikleri
+kendinde eksik gördüğün crm bileşeni
+
+artıların, eksilerin neler?
+atatürk havalimanı nerde? Peki amsterdam nerde kalıyor?
+güçlü gördüğün yönler neler?
+durumsal farkındalık?
+yerli yabancı kaynakları takip ediyor musun?
+kendini eleştirir misin? örnek ?
+iş yerinde çatışma?
+uçak kazası ing anlat?
+dışardan aldığın bir eleştiri söyler misin?
+TCAS?
+Max’larla ilgili durumu biliyor musun?
+stres yönetimi örneği?
+nasıl hazırlandın?
+2015teki kaza neydi?
+en uzun uçuşun neydi?
+hangi tip uçaktı?
+en son ne zaman uçtun? uçak tipin neydi?
+eşinin görevi?
+İngilizce: pilot olmanın iyi kötü yani?
+primary flight display ?
+primary control surfaces?
+secondary control surface?
+başarısızlık anlat.
+B planın nedir? tekrar başvurmayacaksın?
+pilot olamazsan naparsın?
+simulatorde izlediğin senaryoda neler oldu?
+V1 nedir?
+Vrotate nedir?
+Durumsal farkındalık nedir?
+Pilot monitoring? Pilot flying nedir?
+İng:  pilot monitoring durumsal farkındalığını kaybederse nolur? Nasıl bir süreç gerçekleşir?
+Fly by wire nedir?
+Thy filosu
+Dar gövde ile geniş gövde arasındaki fark
+Kaza ve kırım arasındaki fark?
+Thy nin son kırımı?
+Pilotluktaki 3 temel motivasyonun
+Eğitim sürecinde seni en çok ne zorlar
+Ne kadarlık kontrat? Risk değil mi? B planın?
+Havacılıkla ilgili gelişmeleri nereden takip ediyorsun?
+Sivastan buraya ne ile geldin?
+
+İşinde altında yönettiğin bir ekip var mı?
+Pilotta olması gereken özellikler? Bunları nerden okudun?
+CRM bileşenlerinden eksik olduğun ya da geliştirmek istediğin yönün?
+Ekip arkadaşların stresle nasıl başa çıkıyor?
+Şefine sorsak ne der? Süreçten haberi var mı?
+Şefinle ya da bir üst yöneticinle yaşadığın bir çatışma ya da sorun yaşadın mı?
+MPL nedir? MPL ve ATPL farkı?
+Çevrene, ailene seni sorsak ne derler?
+Kendinde geliştirmek istediğin özellik?
+Evli misin?
+her şey olumlu olursa seni hemen Aydın’da başlatmak istesek ihbar süreni yakar mısın?
+Kaptanla İngilizce: max’lerle ilgili temel sorun neydi? Sistemsel miydi başka mıydı?
+Mülakata girerken; heyecan seviyen nedir?
+Pilotaj motivasyonum
+Pilotluğun ne gibi özellikleri seni cezbetti de başvurmayı istedin?
+Liderlik örnek
+Havacılık haberlerini nereden takip ediyorsun? Havacılıkla alakalı en son okuduğun haber neydi? Haberlerin
+doğruluğunu nereden kontrol ediyorsun?
+Önceki THY sürecin nasıldı?
+5 dk İngilizce kısmına geçildi. Burada beni neyin demotive ettiği soruldu. En son bir örnek istediler,
+. Seni uçuş okulunda ne bekliyor. Teorik ve uçuş dersleriyle alakalı neler olacak . teorik dersleri sayar mısın?
+Meteoroloji uçuşu nasıl etkiler.
+IFR ve VFR uçuş.
+Uçakta kaç kişi çalışır.
+Araç kullanıyor musun? Trafikte risk alıp almadığımı ifade etti.
+Mesleki motivasyonumu sordular.
+Yabancılarla çalışıp çalışmadığımı sordular.
+Kültürel çatışma yaşayıp, yaşamadığımı sordular.
+Anlaşmazlık yaşadığın bir durum oldu mu diye sordular. İşyerimden örnek verince sonra özel hayatından ver dediler.
+Esnek biri misin
+Araç sürme sorusu geldi. Trafikte hangi durumda ihlal yapılabilir sence diye sordu?
+Küçük bir çocuğa nasıl anlatırsın uçağın uçtuğunu
+Dar gövde ve geniş gövde uçak arasındaki farklar
+1) Kendini tanıtır mısın?
+2) Ses tonunuz çok güzel. Edebiyata ilginiz var mı? En son okuduğunuz kitap nedir?
+3) Altına imzasını atacağın sözleşmeyi araştırdın mı? Sözleşme bedelini biliyor musun?
+5) Neden pilot olmak istiyorsun?
+6) En son ne öğrendin?
+7) Pilot arkadaşların var demiştin. Onlarla en son neler konuştunuz?
+8) En son kiminle neden tartıştın?
+9) Sektörle alakalı hangi yayınları takip ediyorsun?
+11) Drag tabirini açıklar mısın?
+1) Kendini tanıtır mısın?
+
+7) Süreçte hiç profesyonel destek aldın mı? Sence buna gerek var mı?
+8) İlk başvurunda şimdi olsa böyle yapmam diyeceğin bir durum var mı? Neden böyle düşünüyorsun?"
+uçuş yüzeyleri
+hesap yaptırdılar hocam 737 ile Amerika'ya gidebilir miyim diye
+kendini tanıt
+neden pilot
+erasmus ta yaşananları anlatır mısın.
+havacılıkla en son neler öğrendin
+hangi yayınları takip ediyorsun
+pilot arkadaşlarınla en son ne konuştun
+en son kiminle tartıştın?
+şiir okuyor musun?
+sözleşmenin detayları araştırdın mı?
+140K euro seni korkutmuyor mu?
+.... filmi izledin mi?  en sevdiğin sahne? Orada drag diye bir kelime geçiyor, gerçekten öyle bir kelime var mı? Ne anlama
+geliyor?
+-Kendini tanıtır mısın?
+-Pilotluk motivasyonun?
+-Pilot değilde , kabin memuru da olabilirdin neden pilotluk?
+-Pilotlarda olması gereken özellikler nelerdir?
+-Pilot olmanın zorlukları nelerdir?
+-Sağlıklı olmak zorundaysan bu konuda ne yapıcaksın?
+-Stresli bir olayı anlatır mısın?
+-Geri dönebilecek olsan neyi farklı yapardın?
+-Crm nedir?
+-Crm ne demek nerden okudun bunu?
+-Sence sen hangi bileşende zayıfsın?
+-Açık iletişim dedin, iletişim ile açık iletişim farkı nedir?
+-Yaptığın bir yanlışı anlatır mısın?
+-Sonrasında ne yaptın?
+Captan Pilot girdi;
+-Ne iş yapıyorsun?
+-İşin detaylarını anlatır mısın?
+-Müşterilerin senden ne bekliyor?
+-Usta bulmak zor, ustaların nasıl takip ediyorsun?
+-PM ve PF var sence Pm neleri kontrol etmeli?
+-(İngilizce) What is make you unique?
+-Can you tell me a risk factor that you manage in your job?
+kendini tanıtır mısın
+havacılığa ilgin ne zaman ve nasıl başladı?
+
+y p
+fikir uyuşmazlığı yaşadığın bir örnek? işinizden bir örnek olabilir. nasıl çözdünüz?
+havacılığı nereden takip ediyorsun. oradan en son neler öğrendin
+sence bilgi mi önemli, tecrübe mi?
+kazaları takip ediyor musun? ingilizce bi kazayı anlatır mısın?
+kaptan ve fo nun kokpitte iş dağılımları nasıl olur?
+1-    Kendinizi tanıtır mısınız?
+2-    Tam olarak nerelerde çalışıyorsunuz?
+3-    pilotaja nasıl karar verdiniz?
+4-    Kendinizde geliştirmek istediğiniz bir yön var mı?
+5-    Bu yönünüzü geliştirmek için okuduğunuz bir kitap oldu mu? Bize hangi kitapları önerebilirsiniz?
+6-    Yetkinlik özelliklerinden hangilerine sahip olduğunuzu düşünüyorsunuz?
+7-    Bu saydığınız özelliklerin hepsini kısa kısa örnekleyerek açıklar mısınız?
+8-    Yetkinlik özelliklerinden hangisini geliştirmeniz gerektiğini düşünüyorsunuz?
+9-    Çalıştığınız ortamda anlaşmazlık yaşadığınız ya da çatışma yaşadığınız birisi/bir durum oldu mu?
+10- Hangi tip insanlarla anlaşamazsınız?
+11- Havacılıkla ilgili haberleri nereden takip ediyorsunuz?
+12- En son duyduğunuz haber nedir?
+13- En son duyduğunuz kaza nedir?
+14- En son neye sinirlendiniz?
+15- Tanıştığınız ve konuştuğunuz pilotlar nerelerde çalışıyordu? Bizde miydi, başka bir yerde miydi? Onlardan neler
+öğrendiniz? (kaptan)
+16- Bu süreçlerden sonra siz nasıl bir pilot olursunuz? (kaptan)
+17- Hobileriniz ve ilgi alanlarınız nelerdir? (ingilizce)
+kendinden bahseder misin?
+ne zaman karar verdin pilot olmaya?
+niye pilot olmak istiyorsun?
+zayıf yönün?
+sizi ne strese sokar?
+stresli bir anımdan bahseder misin?
+havada beklenmedik şeylerle karşılaştığın zaman ne yapacaksın?
+inisiyatif aldığın bir örnek verir misin?
+çalıştığınız yerde prosedürleri aştınız mı?
+pilotaj eğitimini araştırdığını söyledin. bize teorik dersleri sayar mısın?
+havacılıkla ilgili haberleri nereden takip ediyorsun? Nepaldeki son kazanın sebebini biliyor musun?
+havacılıkla ilgili en son neyi araştırdın?
+wind shear ı biliyor musun?
+jet stream i biliyor musun?
+Uçuş aşamaları nelerdir
+primary control surfaces
+secondary control surfaces
+stall u anlatır mısın?
+takım çalışması örneği verir misin?
+
+pilotta olması gereken özellikler? sende hangileri var?
+sürekli eğitime açık olmak dedin? hayatından örnek verebilir misin?
+liderliğe yönelik örnek? senden tecrübeli insanları nasıl yönlendirebildin?
+kendinde geliştirmek istediğin özellikler? kişilik özelliği?
+kaptan ingilizce:
+nepaldeki kazayı biliyor musun? ne sebep olmuş olabilir?
+thy de bulunan uçak modelleri?
+sen hangisi ile uçmak istersin?
+-Kendini tanıtır mısın?
+-Neden pilot olmak istiyorsun?
+-Motivasyonun ne?
+-Güçlü yönlerin nelerdir? Bu yönlerini örneklendirir misin?
+-Zayıf yönlerin nelerdir? Bu yönlerini örneklendirir misin?
+(Beğenmedikleri ve genel buldukları bir örnek oldu bir süreçten değil bir durumdan bahsedebilir misin dediler.)
+Ardından kaptan ingilizce devam edelim dedi ve İngilizce kısmına geçildi.
+-Takip ettiğim yayınları sordular bu sorunun cevabı üzerine Max'lerin yaşadığı problemi anlatmam istendi.
+-Ucusun temel prensiplerini anlatabilir misin diye sordu.
+-Crm ne işe yarar bildiğin crm bileşenleri nelerdir diye sordu ve bu bileşenlerin niye önemli olduğunu anlatmamı istedi.
+-Bilinçli bir insan mısın diye bir soru geldi.
+Kendini tanıt.
+Ne iş yapıyorsun
+Pilotta olması gereken özellikler? Hangileri sende var? Hangisi eksik ya da yok?
+Sürece nasıl hazırlandın
+Hangi kaynakları takip ediyorsun hangi kaynakları kullandın. Teknik olarak neler öğrendin bu kaynaklardan
+Crm nedir? bileşenleri? Crm e etki eden unsurlar
+Çatışma ne yaşadın?
+pilotluğa ne zaman karar verdiniz?
+neden üniversitede pilotaj okumadın?
+kaptan ve fo arasında ilişki nasıl olmalıdır? örnek verir misin?
+pilotta olması gereken en önemli özellik ne? risk yönetimi dedin. hayatından örnek verir misin?
+tafada nasıl bir eğitim alacağını biliyor musun? yer eğitiminde hangi dersler var? kaç saat uçuş yapılıyor? lisans
+aşamalarını anlatır mısın?
+anlık stres örneği verir misin?
+babanın yoğun bakımda olduğu dönemi anlatır mısın?
+karşındakine sözünü geçiremediğin, söylediğiniz şeylerin havada kaldığı bir durum oldu mu ?
+
+hangileriyle yüz yüze iletişimde olur?
+güvenlikten bahsettin. kapı güvenliği neden lazım?
+ingilizce seviyenin yeterli olduğunu düşünüyor musun? İng sınavındaki skorların nasıl? İngilizceni geliştirmek için neler
+yapıyorsun?
+uçakta karşılaşabileceğin olumsuzluklar
+radio altimeter
+amsterdam kazasını biliyor musun?
+hızlı karar verdiğin bir örnek
+hangi kaynakları takip ediyorsun
+yaptığın uçuş nasıldı
+son olarak bize sormak istediğin bir şey var mı
+21 şubat
+en son ne zaman sinirlendin?
+Pilotlukta seni nelerin beklediğini biliyor musun?
+Bir pilotun genel olarak görevleri nedir?
+Kendi işinde standart prosedürü takip etmediğin bir durumu anlatır mısın?
+Tail strike nedir? Kalkışta mı yoksa inişte mi çok olur? Sebepleri ne olabilir?
+Kendini tanıt
+havacılığa ilgin ne zaman başladı
+güçlü yanların, güçsüz yanların
+arkadaşların sende zayıf ne görür
+havacılığı nereden takip ediyorsun
+Kabin memuru olan bir pilot adayına: en çok kaç numarada uçmayı seviyorsun?
+Neden pilotluk? Daha önce niye başvurmadın?
+Başka firmada çalışmak istemez misin? Sunexpress de bak Euro cinsinden maaş veriyor, niye düşünmüyorsun?
+Pilotta olması gereken özellikler? Hangisinde iyisin?
+Peki durumsal farkındalığın nasıl? Eline kişisel bilgi formunu veriyor. Ne yanlış görüyorsun. Tekrar baktırdı. (formda 1-2
+bölüm yanlış doldurulmuş.)
+Madem durumsal farkındalığın iyi. Bir örnek verir misin?
+Kabin memuru olan bir pilot adayına: Yıllanmış kabin amirleri var biliyorsun. Hiç sorun yaşamadın mı onlarla?
+Takip ettiğin yayınları söyler misin?
+O kanalın son paylaştığı video nedir? Nepal kazası... o zaman Nepal kazasını İngilizce anlatır mısın?
+Üniversitede aldığın dersler nelerdi?
+Bu derslerde ne öğrendin?
+Çalışırken not alır mısın? Neden?
+Sürece nasıl hazırlandın?
+
+ç ğ
+en son uçuşun ne zaman yaptın
+hobilerim üzerinden sorular (İng)
+kendini tanıt
+neden pilot olmak istiyorsun?
+neden uygun olduğunu düşünüyorsun?
+iletişiminin neden iyi olduğunu düşünüyorsun?
+çatışma örneği?
+şantiyede sahaya çıkar mıydın?
+ekibiniz kaç kişilik?
+geliştirmek istediğin yönler?
+kokpite nasıl yansır sence detaycılık?
+eğitimde seni neler bekliyor?
+dersler neler?
+havacılık ile alakalı takip ettiğin şeyler neler?
+en son okuduğun haber neydi?
+thy ile ilgili en son haber neydi?
+eğitimde seni ne zorlar?
+meslekte ne zorlar?
+thy ile ilgili neler biliyorsun?
+filoda hangi uçaklar var?
+inisiyatif alır mısın? örnek verir misin? nasıl bir geri dönüş aldın?
+B planın var mı?
+Teknik çizim, 3 boyutlu çizim yapan bir adaya: ​ Render nedir? Hiç bilmesem nasıl anlatırsın? 3 boyut 4 boyut nedir?
+Kabin memuru olan bir pilot adayına: ​
+737 ‘de acil durum şeması nerede? İng – planlı emergency landing. Yolcuları
+nasıl çağırırsın
+Kendini tanıt.
+Pilotluğun motive eden yönleri, dezavantajları neler?
+İyi bir pilotta olması gereken özellikler neler?
+Sende hangileri var?
+Hangi crm bileşenlerini geliştirmen gerektiğini düşünüyorsun?
+Çatışma örneği?
+Stres altında çalışmaya örnek?
+Durumsal farkındalığa örnek?
+DLR ve CRM için nasıl bir hazırlık yaptın?
+Türbülans neden olur?
+Kabin memuru olan bir pilot adayına: ​
+Uçakta Brace for impact komutu gelirse ne yaparsın? (İngilizce)
+Kendini tanıtır mısın?
+
+durumsal farkındalık örneği verir misin? (adayın cevabı sonrası: bu genele yayılmış bir önek oldu. Anlık bir durumsal
+farkındalık örneği verir misin?
+Stresli bir anını anlatır mısın? Anlık bir stres yaşadığın bir durumu anlatır mısın?
+iletişim sorunu yaşadığınız ve sonra çözdüğünüz bir olay yaşadınız mı?
+yaptığın bir hatayı söyler misin?
+havacılığı nerden takip ediyorsun?
+güncelde araştırdığını teknik bir konu var mı?
+737 max’lar ile alakalı belgeseli izlediniz mi?
+(stajimda helikopterlerle calistigim icin): askeri helikoper çeşitlerini biliyor musun? helikopterler nasil ucar
+B planınız nedir?
+-neden pilotluk
+-pilotluğun zor yanları
+-bir pilotun sahip olması gereken özellikler
+-sizin güçlü olduğunuz özellikler
+-değiştirmek istediğiniz özellikler
+-b planınız
+-havacılık motivasyonunuz
+-önünüzde sizi bekleyen süreçler
+teknik bilgi, şirket hakkında bilgi, uçak kazaları
+Hangi uçak tipinde uçmak isterdin neden ?
+Sıcak havanın jet motorlarına etkisi?
+kokpite girmişsin en çok ilgini orada ne çekti
+SunExpress’te Kabin memuru olan bir adaya:​
+kend şirketinin pilot programına neden başvurmadın ? Sunexpress’te
+çalışıyosun THY istiyosun boeingde uçmuşsun airbus istiyosun hep böyle yenilik mi ararsın?
+Kendini tanıt
+nereden çıktı bu pilotluk?
+Kendınde begenmedıgın ozellık var mi degıstırmek istediğin, nedir?
+Yakınların seni ne diye elestırır?
+Sence senin hangi yetkınlıklerın pilot olmaya yatkın?
+Durumsal farkındalık dediniz örnek?
+İletişim dediniz örnek?
+Hangi özellik sizde yok? Neden yok?
+Nereden havacılığı takıp ediyorsun?
+en son okuduğun kaza (İng)
+en son öğrendiğin bilgi (İng)
+Kaptan
+Pilotta olması gereken yetkınlıkler?
+
+Nerden geliyor havacılık ve pilotluk isteği
+Bir pilotta olması gereken ve sende olan özellikler? Örnek verebilir misin?
+Eksik olduğunu düşündüğün özellik?
+İş yeri ile alakalı örnekler? İletişim, çatışma yönetimi, problem çözümüne yönelik örnekler?
+Durumsal farkındalık ile çözdüğün bir problem?
+En son takip ettiği şeyler neler? Güncel havacılık gelişmeleri?
+Uçak nasıl uçar? Aynı soru tekrar İng
+Birincil ve ikincil kontrol yüzeyleri? (İng)
+Flap ile slat ne işe yarar? farkı nedir? (İng.)
+Havacılık ve Uzay Psikolojisi kongresine gitmişsin neler öğrendin?
+Havacılık psikolojisi neden önemli? Pilotlar CRM ‘i ne için kullanır?
+Öncelikle o saatte mülakata girecek olan adayların hepsini belge kontrolü ve boy-kilo ölçümü için içeri alıyorlar. Bu esnada
+size sürecin geliştirilebilmesi açısından fikriniz soruluyor. Sizce ne gibi eksiklerimiz var, neler yapılmasını isterdiniz
+gibisinden. Ardından işlemler tamamlamınca tekrar bekleme odasına geçiyorsunuz ve sırayla çağırmaya başlıyorlar.
+CRM’de mülakata girdiğimiz odaların az ilerisinde bir odaya girdim ve içeride 2 İK 1 kaptan vardı.
+İlk konuşan İK çok sıcakkanlı yaklaşıp sizin heyecanınızı, gerginliğinizi almaya çalışıyor ve bu cidden çok hoştu.
+2. İK biraz daha soğuk ama sert tavrı yok normal dümdüz
+Kaptan ise haliyle kaptan olduğu için ağırbaşlı, güçlü ve kendinden emin duruşunu hissedebiliyorsunuz. O da herhangi bir
+baskı veya tersleme yapmadı.
+İçeriğe gelirsek,
+75% CRM ağırlıklı geçti.
+Örnek olarak;
+Pilotlarda olması gereken özellikler, sende hangileri var veya yok,
+Neden pilotluk,
+Karakterinizle ilgili sorular vs.
+Tamamen CRM ile aynıydı o kısımlar.
+(Teknik ve ingilizce kısmıyla kaptan ilgileniyor genelde ama çok değişkenlik gösteriyor bu. İK da birden ing girebiliyor
+konuşmaya. Kimisine teknik sormamışlar kimisine ağır teknik çıkmış, kimisiyle ing konuşmamışlar kimisinin 30 dk
+sürmüş ing. Bu yüzden net bir şey söylemek mümkün değil.
+Özetle; araştıran, öğrenen herkesin bildiği gibi THY’yi tanıyın, uçakları tanıyın, ingilizceniz akışkan ve anlaşılır olsun,
+bunlar önemli faktörler.
+Ama her şeyden önemlisi kendinizi tanıyın…
+Evet CRM geçtiniz ama pilotlukla kıyaslayın tekrardan kendinizi, bol bol sorular sorun kendi kendinize. Mesleğin
+dezavantajlarını ve zorluklarını öğrenin.)
+Bu surec olumsuz olursa B planin var mi?
+Egitimde hangi ucaklar kullaniliyor? (İng)
+Motor cesitleri nelerdir? (İng)
+
+- Kendini tanıt
+- İyi bir pilot nasıl olmalı
+- İyi bir pilotta olan özelliklerin hangisi sende var hangisi yok, neden
+- Stres altında kaldığın bir örnek verebilir misin iş hayatından
+Aviation Herald’ı takip ettiğini söyledin, en son gördüğün incident ve accident nelerdi?
+Kendini tanıt
+İşin esnasında stres yönetimi yaptığın oldu mu?
+Pilotluğun negatif yanlarını düşündün mü?
+Sen uygun musun pilotluğa?
+Hangi özelliği uymaz?
+İnişte arkadan rüzgar nasıl etkiler?
+filoda dar gövde hangi uçaklar var
+İngilizce olarak takip ettiğin haber sayfalarından ne öğrendin en son
+*kendinizi tanıtır mısınız
+* önceki kurul mülakatınız sizce neden olmadı
+*bu süreç içerisinde kendiniz geliştirmek için birşey yaptınız mı veya ne yaptınız
+*hangi crm bileşenlerinde güçlü olduğunuzu düşünüyorsunuz durumsal farkındalığa örnek verebilir misiniz
+durumsal farkındalığa sadece sizin farkettiğiniz ve müdahale ettiğiniz bir durum oldu mu
+*şantiyede farkedemediğiniz veya yanlış yaptığınız bir durum oldu mu
+*hiç iletişim kurmakta zorlandığınız bir durum oldu mu
+*hiç ani karar aldığınız bir durum oldu mu
+*ingilizce: murat terzioglu hocanin yazdigi tezi özet gecer misiniz ve ne ogrendiniz
+kaptan pilot
+thy filosunda kac cesit ucak var
+* ucagin durma mesafesini neler etkiler
+*zemin islaksa bu nasil etkiler
+*suanda yaninda kaptan pilotla uctugunu dusunelim ve hata yapiyor ne yaparsin
+Kendini tanıtır mısın
+Neden pilotluk
+Neden hukuk
+Pilotluk istemeseydin ve hukuk okumasaydın ne olmak isterdin
+Havacılığı nerden takip ediyosun
+Pilotlukta olan sana uymayan özellik ne
+Kriz anında yönettiğin veya yönetemediğin örnek
+İkna ettiğin veya edemediğin örnek
+Kendinde kötü bulduğun değiştirmek istediğin özellik
+Yaptığın hata var mı ne yaptın örnek
+Kaptan
+
+Pilotlar uçuş sırasında dinlenir mi
+Pilotların en zorlandığı aşama nedir neden
+Hangi rüzgarları tercih ederler
+Kuyruk rüzgarının faydası nedir
+Kendini tanıtır mısın?
+Pilotluk nereden çıktı? Ne zaman karar verdin?
+Kokpitte güçlü yönlerin ve geliştirmen gereken yönlerin neler olur?
+Başka geliştirmek istediğin yönün var mı?
+İletişiminin güçlü olduğunu söyledin. Bir örnek verir misin?
+Peki iletişim kuramadığın çözemediğin anlar oldu mu?
+Ne tip insanlarla iletişim kurmakta zorlanırsın?
+hata yaptığın bir örnek verir misin?
+Ani yaşanan kriz ortamında çözdüğün bir şey oldu mu?
+Uçuş deneyiminiz nasıldı?
+Kaptan
+Ppl cpl atpl nedir? Farkı nedir?
+Ben pisti görmüyorsam inebilir miyim? Görüşüm 0, inebilir miyim?
+ILS nedir?
+İnişte ön rüzgar ister miyiz? Arka rüzgar nasıl etkiler?
+Pilotlarla kabini ayıran bir alan var mı ? kapı niye kapalı tutuluyor? Bununla ilgili kaza örneği verir misin?
+Mesela terörist kabin memurunu rehin aldı ve öldürmekle tehdit ediyor. “Kokpit kapısını açmazsan öldürürüm” diyor ne
+yaparsın? Böyle bir durumda pilot terör saldırısı yaşadığını dışarıya nasıl haber verir?
+Çevrenizden olumlu veya olumsuz geri bildirimler nelerdir? Başka neyi eleştirirler?
+Bu süreçte havacılığı tanımak için neler yaptını?
+İlk kurul mülakatında sence niye elendin?
+Kendinizi tanıtırmısınız
+Neden pilotluğu istiyorsunuz?
+Sürece nasıl hazırlandınız
+Bu mesleği yaparken ne gibi zorluklarla karşılacaksınız
+Pilot tanıdığınız var mı eğer var ise onlara danıştığınızda bu meslekte Sizi ne zorlayacak?
+Havacılığın dili neden ingilizcedir?
+1.​
+Kendinizi tanıtır mısınız?
+2.​
+Doktora olmak üzere kariyerinde ilerlediğinizi görüyoruz neden pilot olmak istiyorsunuz?
+3.​
+Pilotaja olan ilgiliniz nasıl başladı? Nasıl karar verdiniz?
+Pilot olma motivasyonunuz nedir?
+
+10.​
+Herkesin sevmediği değiştirmek istediği yönleri vardır sizinki nedir?
+11.​
+Kötü özelliğe bir örnek daha verir misiniz?
+12.​
+Hangi tip uçakla uçmak istersiniz?
+13.​
+CRM değerlendirmesindeki çalışmada sizin kendinizi gösterdiğiniz nokta neydi?
+14.​
+Havacılıkla ilgili haberleri nereden takip ediyorsunuz?
+15.​
+Kariyer hedefiniz nedir?
+16.​
+Bugün olumsuz sonuç alırsanız B planınız nedir?
+17.​
+Başka şirketlere başvuruda bulundunuz mu?
+18.​
+Panik olduğunuz bir durum yaşadınız mı?
+19.​
+Sizin işinizde risk almak gibi durumlar olmadığını düşünüyorum öyle mi?
+20.​
+ING: İngilizce seviyenizin günlük yaşam ve pilotaj için yeterli olduğunu düşünüyor musunuz?
+21.​
+Türkiye’deki havacılık hakkında ne düşünüyorsunuz?
+22.​
+Türk hava yolları filosunda hangi uçaklar vardır?
+23.​
+Havacılıkla iligili olarak öğrendiğiniz terimler nelerdir?
+24.​
+Pilot olursanız doktorayı bırakır mısınız?
+25.​
+Kariyer hedefinizde uçuş eğitmenliğini detaylandırır mısınız?
+26.​
+B787 hakkında ki bilgileriniz nelerdir
+2019’daki sürecin nerede kaldı?
+Panik yaşadığın, korku kaygı yaşadığın durum oldu mu?
+Soğukkanlılığa örnek verir misin?
+Analitik düşünme örneği?
+Stres yönetimi örneği?
+Kaptan
+İelts 7. Speaking 6. Yeterli olduğunu düşünüyor musun?
+Kendinizi tanıtır mısınız?
+Çok emek vermişsin baya sertifiikan var mesleğinle ilgili neden pilot olmak istiyorsun ?
+Olması gereken ve olmaması gereken kişilikler kısa kısa açıklar mısın ?
+Kendinde eksik gördüğün yada geliştirmen gerekli olarak hangilerini görüyorsun?
+Hatalı bir kararını anlatır mısın hatalarından ders çıkardın mı ?
+İngilizce: Takip ettiğin yayınlar IK sordu?
+Kaptan: Decision making yaptığın bir anını anlatır mısın?
+Kendini tanıt
+Sevdiğin özellik? Sevmediğin özellik?
+CRM bileşenlerinden bahseder misin?
+Hangisi sende daha ağır basıyor? Başka var mı?
+Son izlediğin kazayı anlatır mısın?
+Uçaklarla ilgili en son nelere baktın? Hangi sistemlere baktın?
+ILS sistemini kısaca anlatır mısın?
+Kaptan
+THY ‘nin yaptığı en büyük kazayı biliyor musun?
+
+Kendini tanıt
+Neden pilotluk?
+Bir pilotta olması gereken özellikler? Sende hangileri var? Hangisini geliştirmek istersin, hangisi sende azdır?
+Olmaması gereken özellikler?
+Pandemide neler yaptın? Nasıl geliştirdin kendini?
+Eşin seni destekliyor mu?
+Nelere sinirlenirsin? En son neye sinirlendin?
+Birine bağırır mısın, sesini yükseltir misin?
+Arkadaşların seninle ilgili neyi eleştirir? Başka ne var?
+Eşin sende neyi eleştirir?
+Bir yöneticinle anlaşmazlık yaşadın mı? Nasıl çözdün?
+İkna olduğun bir örnek?
+Eğitimde seni neler bekliyor?
+Kaptan
+Uçakta mühendis olarak ilk ilgini çeken nedir?
+Kokpitin içinde ilgili çeken bir sistem var mı? TCAS neye yarar?
+İng: hayatındaki en sıkıntılı dönem ne zamandı? Pandemi sürecini nasıl atlattın?
+Motivasyon. Neden bu mesleği istiyorsun?
+Yakınlarınızın eleştirdiği özellikleriniz?
+İng: güçlü yönün? Pozitif iletişim dedin, örnek verir misin?
+Kaptan
+Filomuzdaki uçakları biliyor musun?
+durma mesafesini etkileyen durumlar neler?
+1) kendini istediğin zaman tanıtmaya başlayabilirsin
+2) kendinin güçlü olduğunu düşündüğün yönlerin neler?( durumsal farkındalık, iletişim, liderlik, stres yönetimi dedim
+Hepsinden örnek istedi.)
+3) çatışma yaşayıp çözdüğünüz olayı paylaşır mısınız?
+4) B planınız nedir? Olumsuz olması durumunda planlarınız neler?
+5) İK İngilizce: havacılık ile alakalı haberleri nereden takip ediyorsunuz? En son okuduğunuz haberden bahseder misiniz?
+Kaptan
+1) uçak filomuzda hangi uçaklar var?
+2) piste yaklaşma sırasındayız. Durma mesafemizi ne etkiler?
+İng: en son havacılıkla ilgili ne öğrendin?
+Olumlu olumsuz özelliklerin?
+Bir pilotta olması gereken özellikler?
+CRM bileşenlerini destekleyici örnekler?
+
+kendimizi tanıttığımız, olumlu olumsuz yönlerimiz, motivasyonumuz vs gibi sık gördüğümüz sorular
+takip ettiğim haber kaynaklarınını sordular, devam sorusu olarak havacılık güvenliği ile ilgili bir yazı okuyup okumadığım
+soruldu.
+ingilizceniz bu pozisyon için yeterli mi?
+Uçuş eğitiminde hocanız size uygunsuz konuştu, ne yaparsınız?
+motivasyon sorusu ardından devam sorusu: uzun süre sadece iç hatlarda 4 bacak uçunca sıkılmayacak mısın?
+kurul re-test olmuşsun. İlk seferde sence neden elendin?
+Ağabeyin eğitimde en çok senin neyi zorlayacağını düşünüyor? Senin olumsuz yönlerini ona sorsak ne der?
+Meslek hayatında en çok seni ne zorlar?
+Özgeçmişim üzerinden sorular
+thy’ye olan ilgim
+motivasyonumu kıran, beni sinirlendiren şeyler için örnek
+hangi uçak modeline yakınsın
+İngilizce: hangi havacılık kaynaklarını takip ediyorsun?
+Hangi crm bileşenlerinde iyisin? Başka var mı?
+Geliştirmen gereken bileşenler neler sence?
+Çevrenizde pilot varmı? Pilotlukla ilgili neler biliyorsun?
+B planın var mı?
+İş yükü ve yorgunluk yönetimi anlamında ne gibi zorluklar yaşacağınızı düşünüyorsunuz?
+Ne tür insanlarla anlaşamazsınız?
+Çatışma yönetimi örneği?
+CRM re-test ‘e nasıl hazırlandın? Nasıl geliştirdin?
+Havacılık için nereleri takip ediyorsun? Skybrary’de en son neyi okudun? Başka neler okudun?
+Durumsal farkındalık nedir?
+CRM bileşenlerini sayar mısın?
+Uçuş prensipleri?
+Drag nedir?
+Uçak nasıl uçar?
+(merhaba, içten cevaplar verirsen memnun oluruz)
+Kendini tanıtır mısın?
+Başka sektörde ilerliyormuşsun, neden pilotluk?
+Bir pilotta olmaması gereken özellik var mı?
+Olumsuz özellik?
+Crm bileşenlerinden neyi eksik görüyorsun?
+
+DLR ile ilgili ne önerdiler?
+DLR’dan neden re-test oldun?
+Kaptan
+Maket yapıyormuşsun? En son hangi maketi yaptın?
+ILS approach’ları biliyor musun? Anlatır mısın?
+Başka hava yolu şirketlerine başvurdun mu?
+Neden THY?
+Pilot olmak ile ilgili ilk eylemini ne zaman yaptın?
+En son okuduğun makale?
+Kendini tanıt
+Pilotta olması gereken özellikler
+Sende bulunan özellikler, Sonrasında örnek istedi
+Olumsuz özelliklerin, Yine örnek istedi
+Stresli anın?
+Risk alır mısın?
+Uçak tipleri
+Thy hakkında son haber gelişmeler
+Profesyonel hayatta yaptığın bir hata(ing.)
+Kendinizi tanıdın?
+Bu pilotluk düşüncesi ne zaman başladı?
+Pilotluğun sizin için bir dezavantajı var mı?
+İşte nasıl çalışıyorsunuz? Ekibiniz kaç kişi?
+Ekibinizden biriyle bir çatışma yaşadınız mı?
+Strese girdiğiniz zaman bunu nasıl yönetiyorsunuz? Bir örnek var mı?
+THY ile ilgili ne biliyorsun?
+Favori uçağınız var mı? Boeing...
+Kaptan
+As an Airbus captain we say if it is boeing we’re not going :)))))
+İng: madem b737 seviyorsun. 737 max ile ilgili durumu bilmen lazım. anlatır mısın?
+İng: Do you know principles of flight? What is drag?
+İng: How does an aircraft fly?
+-Kendinizi tanıtın
+-Pilotluğa olan motivasyonunuz nedir?
+
+-Seviyorsanız neden bırakmak istiyorsunuz?
+-Hangi kaynakları takip ediyorsunuz?
+-Öğrenmeye açığım dediniz buna dair neler yapıyorsunuz?
+İk-İng
+-O kaynaktan en son neyi izlediniz öğrendiniz?
+Kaptan
+-Filoda hangi uçaklar var?
+-İniş mesafesini ne etkiler?
+Okuduğun bölüm mühendislik değil, sadece mühendis almaya devam etsek ne yapacaktın?
+Sevmediğin bölümü okurken zorlanmışsındır doğru mu?
+Kendinde gelişime açık olduğunu düşündüğün bir kişilik özelliği
+Bize bi çatışma anını anlatır mısın
+Kendimi tanıtarak başladım
+Bu mülakat son şansınız farkındasınız ve olumsuz olursa başka planınız var mı
+İyi pilot olacağınızı düşündüren özellikleriniz neler
+Bunun tam tersini sorsaydım peki?
+Havacılıkla ilgili en son ne öğrendin ve takip ettiğin kaynaklar
+Kaptan: dürüstçe cevap ver gerçekten takip ediyor musun yoksa biz soracağız diye mi takibe aldın
+Zor şartlarda soğuk kanlılığımı korurum dediniz ama peki bunu koruyamadığınız bir anı anlatır mısınız
+Bu anıyı anlattıktan sonra kaptan: sık yapar mısınız böyle , bir daha yapmamak için nasıl önlemler alırsın
+Yaptığınız bir hatayı anlatın
+İletişim yeteneğinizle çözdüğünüz bir durumu anlatın
+Kaptan ingilizce: sence kendi mesleğini yaparken iyi bir ingilizce seviyesi şart mı yoksa temel şeyleri bilsen yeter mi
+Acil/istenmeyen durumlarda takip etmek için bir kısaltma ve takip edilecek şeyler şemanız var mı
+Kaptan Türkçe: uçuşa tehdit oluşturacak şeyler nedir sence
+Peki pilotların istenmeyen durumlarda takip etmeleri gereken bir prosedür var mı
+Son yaklaşmada neler olsun istemezsin
+Kendini tanıtır mısın?
+Neden pilot olmak istiyorsun?
+Bu mesleğin zorlukları neler?
+Farklı ülkeler görebileceğin başka meslek de seçebilirdin? Niye pilotluk?
+Bir pilotta olması gereken özellikler? Sende hangileri var?
+Peki hangi özelliğini geliştirmen gerekir? Peki bunu geliştirmek için ne yaptın?
+Hiç iletişime kapalı bir insanla bir anın var mı? Bu durumun nasıl üstesinden geldin?
+Hızlı düşünüp hızlı karar verebiliyormuşsun. Bir örnek verir misin?
+İng: şu ana kadar pilot olmak için neler yaptın? Hangi kitapları okudun? O okuduğun kitapta en önemli bilgi neydi?
+Kaptan Pilot
+
+Kendini tanıtır mısın?
+Pilot olmaya ne zaman karar verdin?
+Helikopterler ile ilgiliymişsin... helikopterler nasıl uçuyor? Pervanelerin çalışma prensibi?
+Uçak nasıl uçar?
+Bizde hangi tip uçaklar var?
+İK ve kaptan. Sorduklari sorular su sekilde:
+1: Kendinizi tanitin
+2: Neden pilot olmak istiyorsunuz
+3: Havacılıkla erken tanismissiniz neden bu zamana kadar basvurmadiniz
+4: Tanistiginiz pilotlarla ortak ozellikleriniz neler
+5: Peki sizde olmayan ya da elestirildiginiz yonler neler
+6: Stresi yonetemediginiz bir ornek
+7: İyi iletisim kuramadiginiz bir ornek
+8: Birini ikna edemediginiz bir ornek
+9: Havacılığı nereden takip ediyorsunuz
+10: Havacılıkta teknik konular icin hangi kaynagi kullaniyorsunuz
+11: Bu kaynaktan en son hangi teknik bilgiyi orendiniz
+12: MCAS nedir (ingilizce - İK)
+13: Ucak nasil ucar (ingilizce - Kaptan) bu soruyla birlikte sadece kaptan konustu ve hep İngilizce devam etti.
+14: Lift nasil uretilir
+15: İlerde cocuk sahibi olmak istesen ne yapacaksin
+16: İstanbula tasinmak zorundasin bu konusa ne dusunuyorsun
+FO ’sun sana nereye gitmek istiyorsan oraya git dediler uçağı nereye uçurursun? ... niye o şehir? ... o şehri bir insana
+benzetsen kime benzetirsin?
+nereye uçmak istemezsin sorusu vardı hocam asla gitmek istemeyeceğin sana kendini kötü hissettirecek bir yer? peki
+orada bir kaç gün kalmak istersen bunlarla nasıl başedersin
+- kendini tanıt
+- motivasyon nedenlere
+- Neden ilk crm olumsuz oldu .geliştirmek için ne yapıyorsun .
+-Kendinde gördüğün olumlu ve olumsuz özelliklerin
+- stres yaşadığım örnek
+- hata yaptığın ornek
+- çatışma yaşadığın örnek
+-ikna ettiğin ve edemediğin örnek.
+- havacılıkta neleri takip ediyorsun.
+- hayattaki en önemli verdiğin karar neydi.
+
+Dispatch odasında uçuşa giden bir kaptan neler yapar anlatirmiin dedi , ( ben burada diğer uçuş personeli ile tanışır ,
+uçuşa dair bilgileri alır , ( rota gibi ) , notam varsa alır, metar hakkında bilgi alır , yakıt hesaplamaları yapar dedimm
+sadece.
+- sonra 2 foto gösterdi airbus320 ve b787 bunlar hangi uçaklar diye sordu .
+Durumlarını açıkla dedi , Airbus duz uçuşta , Boeing icis yada kalkış yapıyordu . ( iniş takımları airbusda kapalıydı , Boeing
+de açıktı o yüzden öyle dedim)
+- İniş takımı aşağıda kalsa ne olur dedi .
+- İniş takımı aşağı sabit kalan ucaklar niye var dedi , hangi ucaklar onlar diye sordu.
+- Winglet varmı diye sordu , Varsa niye var hangi amaçla kullanılıyor diye sordu .
+Kendinizi tanıtırmısınız?
+Sizce neden re-test olmuştunuz?
+Re-test sürecinde neler yaptınız?/nasıl hazırlandınız?
+Neden pilot olmak istiyorsunuz?
+Kendinizden yaşça büyük birisini ikna edemediğiniz bir durum oldu mu?
+En son Neyi başarmak için çabaladınız?
+Lift nasıl üretilir?
+Stall nedir?
+Assertiveness nedir?
+Havacılıktaki gelişmeleri nerelerden takip ediyorsunuz?
+Auprt eğitimi nedir?
+Uçtuğunuzu söylediniz neler yaptınız?
+Termiğe girdiğinizi söylediniz termik nedir?
+Kendini tanıt
+Niye pilotluk
+Bir sürü şey yapmışsınız? Biraz kafa karışıklığı mı var?
+Olumlu olumsuz örnekler
+Stres örneği
+İletişim üzerinde durdunuz. İkna edemediğiniz biri oldu mu?
+Pozitif yönlerin nedir?
+Durumsal farkındalık örneği verir misin?
+İng. İş yerinde bir iş arkadaşınızla yaşadığınız anlaşmazlık oldu mu? Nasıl çözdünüz?
+en son okuduğum haberi sordu biraz eski bir haber söyledim araya kaptan girdi daha güncel bir haber okudunuz mu
+özellikle uçak kazası var mı okuduğunuz mesela Rusyada olan uçak kazasını okudunuz mu dedi ben de onu anlattım
+Kendini tanıt
+Nye pilotluk ne iş yapıyosun
+Üniversiteyi neden uzattın?
+2019 crm’de aldığın feedback’ler nelerdi? Geliştirmek için neler yaptın?
+Stres senin için ne ifade ediyor? Nasıl yönetirsin?
+Simülatöre kurul öncesi gitmişsin? Niye daha önce gitmedin?
+Hangi uçaklarda uçtun simülatörde?
+
+Kendini tanıt
+Eksik gördüğün yanlar. İyi gördüğün yanlar
+Crm retest olmuşsun. Feedback’lerin nelerdi? Neler yaptın geliştirmek için?
+Pilotluk motivasyonun? Pilotluk isteğin nereden geliyor?
+Uçuş okulundan bilgi almaya gittin mi hiç?
+Simülatöre gittin mi? Neden gitmedin?
+İlk mülakatta neden kaldın sence?
+O mülakatına bir şey eklemek istesen ne eklerdin? Bir örnek verebilir misin bununla ilgili?
+Çok stresli bir anınızı anlatır mısın? Sonrasında ne oldu? Hatayı farkettikten sonra ne yaptın?
+Buraya başvurmaya nasıl karar verdiniz? Tanıdığınız kim? Hangi filoda uçuyor?
+Uçaklarla ne zamandır ilgilisin?
+Boeing mi Airbus mı?  Airbus ‘ta ne farklılık var? Başka uçaklarda fly by wire yok mu?
+Microsoft Flight simulator’de neler yapıyorsun? Hangi uçakları kullanıyorsun orada?
+747 ve A320 ‘nin farkı nedir? Simulator’de kullanım açısından farklılıklar?
+Kaptan Pilot
+İstanbulun neresinden geliyorsun? Geldiğin yeri, semti elinde gösterebilir misin, nerende kalıyor?
+Bir arkadaşın var, o da kurul mülakatına gelecek diyelim. Bu odaya nasıl geleceğini anlatır mısın, yönlerle alakalı detay
+vererek.
+Peki sen şimdi bu binadan çıkmak için nerelere yürüyeceksin, döneceksin anlatır mısın?
+Kendinizi tanıtır mısınız?
+Neden pilotluk?
+Pilotlarda olması gereken belli başlı özellikler var? Peki sen yarın öbür gün pilot olursan seni zorlayacak şeyler ya da daha
+kolay yapacağın şeyler ne olur?
+Kendini tanıtır mısın?
+Kaptan:
+Madem abdde bi sene kaldın aksanının iyi olması gerekiyor? (İng)
+Tafa'da hangi uçaklar var? (İng)
+Nasıl bir eğitim alacağını biliyor musun? (İng)
+Derslerden bazılarını sayabilir misin? (İng)
+Gözlük sorun olmayacak mı?
+İk:
+Neden pilot olmak istiyorsun?
+Pilotluğa ilgin ne zaman nasıl başladı?
+
+Yaşadığın bi çatışmayı anlat, nasıl çözdün?
+Havacılıkla ilgili neleri takip ediyorsun?
+Neden süreç belli olmadan işinden ayrıldın?
+Kaptan: (en son çıkarken) benim önümde tablet mi vardı pc mi?
+stres yönetimi yaptığın bir anı
+uçuşun aşamalarını anlatır mısın
+dispatcher odasında neler yapılıyor
+hangi kaynakları takip ediyorsun
+b planın ne
+Niye pilotluk
+Pilotta olması gereken ama sende olmayan, eksikliklerin
+Kriz anını yönettiğin bir anı
+Hata anısı
+Ekip arkadaşlarının seni eleştirdiği ve çatışma yaşadığın bir anı
+Kaptanlara meslek hakkında neler sordun, nelerden yakınıyorlardı
+İngilizce: süreç için ne araştırdım (uzunca sorulmuş)
+havacılık motivasyonu
+iş yerinde yaşadığın çatışma örneği
+Aydında eğitim alacak olman aile hayatını zorlamayacak mı
+eğitimde seni ne zorlar
+uçuş aşamasında ne zorlar?
+güçlü yönlerin zayıf yönlerin
+daha önce başka hava yolu şirketine başvurdun mu?
+pandemide neler yaptın?
+askeri okul düşünmedin mi
+gelecekte pilotsuz uçaklar olacak mı sence? yolcular bu durumu tercih eder mi sence?
+b planın nedir?
+Pilot olmaya karar vermendeki faktörler
+Çevrendeki pilotların söylediği olumsuzluklar neler
+Güçlü ve zayıf yönlerin neler
+Hata örneği
+Aniden stres olduğun bir örnek
+Çalışma arkadaşlarınla fikir ayrılığı yaşadın mı
+Kaptan: lets con.. english
+Havacılığı nereden takip ediyorsun, en son ne haberi okudun ? (ingilizce)
+Simulatore gitmissin ya hangi aletleri kullandiniz ucusta ? (İngilizce)
+Filomuzda hangi ucaklar var ? ( ingilizce )
+İngilizce kısmı 3-4 dk sürmüstür, benden once giren adaylarin kisa surmus
+Benim uzun surmesinin sebebi tek tek ingilizce a330-300, a330-200 vs diye detaylı aciklamam oldu
+
+ğ ,
+ğ ,
+Peki nerden çıktı pilotluk?
+Tafaya gittin mi hiç?(aydın’da yaşamam sebebiyle sorulduğunu düşünüyorum)
+Sürece nasıl hazırlandın?
+Peki hep iyi şeylerden konuştuk, hiç yok mu zayıf bir özelliğiniz? Cevaba istinaden, bu kadar mı, başka?
+Profesyonel olarak baya çalışmışsınız, hiç hata yaptınız mı? Yaptıysanız nasıl çözdünüz?
+Peki burası olumsuz olursa planınız nedir?
+Kaptan- (tamamen ingilizce)
+Thy den bahseder misin? Thy ile ilgili ne düşünüyosun?
+Pilotluk nasıl bir meslek? Zor mu?
+Peki hazır mısın?
+Buraya nasıl geldin? (Uçakla diyip, tipini belirttim)
+İstanbul havalimanına mı indin?
+Peki oturduğun yere göre istanbul havalimanı nerede kalıyor?
+Kendini tanıtma
+Çatışma örneği
+Kendimde değiştirmek istediğim özellikler
+Pilot olmaya uygun olan özelliklerim
+Crme göre hangi yetkinliklerde iyisin kötüsün
+Kriz anı örneği
+Neden pilotluk
+Uçak kaç km hızla uçar
+2 motorlu ve 3-4 motorlu uçakların farkları nelerdir
+Oturduğun yerden evini işaret eder misin
+
+Kendi mesleğimle (mimarlık) ilgili bir örnek verip bu durumda nasıl davranırdın dedi
+Boğaziçi köprüsüne kaç araba sığar
+yaşadığın yer nerde kalıyor.
+Yeni havalimanı nerede kalıyor
+Boğaziçi köprüsüne kaç araba sığar.
+-Kendinizi tanıtır mısınız? (Bir süre yurtdışında yaşadığımı söyledim onun üzerine alttaki sorular soruldu)
+-Hangi ülkelerde ne kadar süre yaşadınız?
+-Yurtdışına bir proje için mi gittiniz?
+-Yurtdışındayken ne gibi işler yaptınız?
+-Havacılıkla nasıl tanıştınız?
+-Pilotlarda olması gereken özellikler neler?
+-Bu özelliklerden sizde olanlar hangileri?
+-Söylediğim her bir özellik için örnek soruldu (hızlı ve doğru karar verme, stres yönetimi)
+-Gelişime açık yönüm ve bir örnek
+-Havacılıkla ilgili kendinizı geliştirmek için neler yaptınız?
+
+-Teknik bilgin var mı uçaklara dair? (Temel düzeyde var dedim, muhtemelen bu sebeple teknik sorular temel düzeyde
+geldi)
+-Basit şekilde anlat, küçük bir uçak nasıl uçar?
+-Lift nasıl üretilir?
+-Kanat dışında lifte etki eden bir şey var mı uçakta? (Flaplardan bahsettim, tamam güzel flapları da biliyorsun diye bir
+yorumda bulundu)
+-Thrust nasıl üretilir?
+-Ticari uçaklarda hangi tür motorlar kullanılıyor?
+-Propeller motorlar kullanılır mı peki?
+-İki kez B737-800 simülatörüne gitmişsin, ne gibi teknik hazırlıklar yaptın?
+-Çok sakin bir yapın olduğunu söyledin, bu sakinlik kokpitte seni nasıl etkiler?
+Daha sonra İK tekrar sözü aldı ve Ankara’da yaşadığım için İstanbul’a taşınacak olmakla ilgili görüşlerimi sordu. Son
+olarak da ailemin bu konuda destek olup olmadığını ve neler düşündüklerini sordu ve bitirdi. Ortalama 20-25 dakika
+kadar süren güzel bir mülakattı diye düşünüyorum.
+Bana crm ağırlıklı olarak
+pilotlukta kendinde gördüğün artı özellikler eksi özellikler
+ne zaman havacılığa ilgin başladı
+artı gördüğüm yönlerden birine sadece örnek istediler .
+hangi havacılık yayınlarını takip ediyorsun.
+Kaptan
+uzay mühendisi olduğum için uzay mühendisleri ne yapıyor ne farkı var diğer mühendislerden ?
+bir de aerodinamik biliyorsun madem stallı anlat dedi
+Heyecanınızı 1’den 10’a kadar puanlayın. Peki sizi heyecanlı görmek için kaç puan lazım?
+Peki sizce neden elendiniz? Bunları geliştirmek için neler yaptınız?
+İş yerinden örnekler? Kriz anı?
+Bir arkadaşınızla bir problem yaşadınız mı?
+İşte yapmayı unuttuğunuz / atladığınız bir şey oldu mu? Nasıl çözdünüz?
+Bunu başardığım için çok mutluyum dediğiniz bir iş var mı?
+Kendinizde olumsuz gördüğün özelliklerin? Başka var mı?
+İşte yaparken stres yaptığınız bir şey oldu mu?
+Simülatöre gitmişsin? Neler yaptın?
+Stall nedir?
+Bu süreç olumlu olursa sizi neler bekliyor biliyor musunuz?
+3 İK, 1 Kaptan Pilot
+Kendinizi tanıtır mısınız?
+Crm bileşenleri nelerdir?
+Sizde hangileri olduğunu düşünüyorsunuz?
+İlk crm’de kaldınız ve feedback vermiyoruz sizce nedendi ve düzeltmek için ne yaptınız?
+
+B planınız nedir?
+Takip ettiğiniz sayfalar vs var mı, varsa nelerdir?
+Pilotluk motivasyonu?
+Proaktiflik örneği?
+Liderlik örneği?
+İletişim örneği?
+Durumsal farkındalık örneği? Peki bu bu mülakat odasının kapı numarası kaçtı?
+Simülatörde hangi uçakta uçtun?
+İnişte bir uçak neler yapar?
+ILS nedir?
+Filomuzda hangi uçaklar var?
+Kurul olumsuz olursa B planı?
+Üniversiteden başlayarak kendinden bahseder misin?
+Nereden çıktı pilotluk?
+Motivasyonun nedir?
+Kriz anı yönettin mi? Peki sonra kime bilgi verdin?
+Çatışma yönetimi örneği?
+Hiç çözemediğin  ya da hata yaptığın bir şey oldu mu?
+Kendinde beğenmediğin bir huy?
+Başkası tarafından aldığın bir eleştiri var mı?
+Kaptan
+İngilizce – THY’yi anlat.
+THY’de kaç pilot var?
+Kendini tanıt
+Motivasyonun nedir?
+Zayıf yönlerin?
+Güçlü yönlerin? Durumsal farkındalık örneği?
+İş hayatında yaşadığın iletişim sorunun?
+Yaptığın bir hata?
+Crm’de ilk seferde niye geçemedim? Neler yaptın? (Verdiğim bütün örnekler irdelediler, daha detay istendi.)
+Kaptan – İng başladı
+Havacılıkla alakalı gelişmeleri nereden takip ediyorsun?
+Neler öğrendin buralardan?
+Bir uçak nasıl iner?
+
+Kokpitte olacaksın. Arkanda bir sürü yolcu olacak. Zor yerlere gideceksin, hastalıkların olduğu yerlere... riskli durumlar
+var,  korkmuyor musun?
+Wind shear nedir?
+ILS nedir?
+Kendini tanıt
+Neden pilotluk
+...
+Kaptan – İng
+Çalışmak için neler yaptın?
+Hiç İstanbul havalimanından uçtun mu?
+Sabiha Gökçen ‘in pisti hangi yönüne baktığını biliyor musun?
+İstanbul’dan kalktık. Los Angeles’a gidiyoruz. Uçuşumuzu kötü etkileyecek şeyler neler olabilir?
+Sürecin olumsuz olursa ne yapacaksın? Re-test de olumsuz olursa ne yapacaksın?
+Okuduğun üni’de pilotaj bölümü var mı? Oradan arkadaşların var mıydı?
+ILS
+Yaklaşma çeşitleri
+Son havacılık gelişmeleri
+Türbülans
+Risk yönetimi
+motorun detaylarını, hidrolik sistemlerin detaylarını sormuşlar.
+-havacılık haberlerini nereden takip ediyorsun?
+-simülasyonlara gitmişsin, airbus ve Boeing arasında gözüne çarpan ilk farklılık
+-CRM nedir

@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+appsettings.json
+appsettings.Development.json
+*.user
+
+# PyCharm / Python
+.idea/
+__pycache__/
+venv/
+.env
+*.pyc
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db

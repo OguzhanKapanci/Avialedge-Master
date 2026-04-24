@@ -1,0 +1,197 @@
+/* =========================================
+   1. DEÐÝÞKENLER VE GENEL AYARLAR
+   ========================================= */
+:root {
+    --avialedge-lavender: #ceaeeb; /* Lavanta/Lila */
+    --primary-color: #433b6b; /* Koyu Mor */
+    --primary-dark: #322c50; /* Daha Koyu Mor */
+    --glass-bg: rgba(255, 255, 255, 0.85); /* Panellerin arka planý */
+}
+
+html {
+    font-size: 16px;
+    min-height: 100%;
+}
+
+body {
+    background: url('/img/kapdokya.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1a1a1a;
+}
+
+/* Sayfa içeriðini navbar'dan aþaðý çekme */
+.container.mt-5 {
+    margin-top: 120px !important;
+}
+
+/* =========================================
+   2. NAVBAR (NAVIGASYON)
+   ========================================= */
+.navbar-main {
+    background: rgba(206, 174, 235, 0.9) !important; /* Lavanta cam efekti */
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding: 0.8rem 0;
+    z-index: 1050;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+    .navbar-main .navbar-brand,
+    .navbar-main .nav-link {
+        color: #ffffff !important;
+        font-size: 1.15rem !important;
+        font-weight: 700 !important;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+    }
+
+        .navbar-main .nav-link:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+
+.avatar-circle {
+    width: 32px;
+    height: 32px;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+
+.navbar-nav .nav-link {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+    .navbar-nav .nav-link:hover {
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+
+.animate__fadeIn {
+    animation-duration: 0.3s;
+}
+
+.dropdown-menu {
+    border-radius: 12px;
+    padding: 10px;
+    min-width: 180px;
+}
+
+
+/* =========================================
+   3. GENEL BÝLEÞENLER (CAM PANEL, BUTON, INPUT)
+   ========================================= */
+.glass-panel {
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(206, 174, 235, 0.4) !important;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.btn-main {
+    background-color: var(--primary-color) !important;
+    color: white !important;
+    font-weight: 700;
+    padding: 12px 30px;
+    border-radius: 12px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+    .btn-main:hover {
+        background-color: var(--primary-dark) !important;
+        transform: scale(1.05);
+    }
+
+.form-control {
+    background: #ffffff !important;
+    border: 2px solid var(--avialedge-lavender) !important;
+    color: #000 !important;
+    font-size: 1.1rem;
+    height: 50px;
+    border-radius: 10px;
+}
+
+/* =========================================
+   4. HOME INDEX (ANA SAYFA) ÖZEL
+   ========================================= */
+.hero-title {
+    color: var(--primary-color) !important;
+    font-weight: 800;
+}
+
+.hero-description, .hero-sub-description {
+    color: #1a1a1a !important;
+    font-weight: 600;
+}
+
+.feature-icon {
+    color: #8e44ad !important; /* Canlý Mor */
+}
+
+.card-title {
+    color: var(--primary-color) !important;
+}
+
+.card-text {
+    color: #333333 !important;
+    font-weight: 500;
+}
+
+/* =========================================
+   5. CHATBOT INDEX ÖZEL
+   ========================================= */
+.sub-header {
+    color: #ffffff !important; /* Bulutlarýn üstünde beyaz kalsýn */
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+
+.section-label {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.result-text {
+    color: #000000 !important;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.bg-dark-purple {
+    background-color: var(--primary-dark) !important;
+    color: white !important;
+}
+
+/* Cevap hazýrlanýyor animasyonu */
+.pulse-loading {
+    animation: pulse-animation 1.5s infinite;
+}
+
+@keyframes pulse-animation {
+    0% {
+        opacity: 0.5;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.5;
+    }
+}
+
+.italic-text {
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.6) !important;
+}

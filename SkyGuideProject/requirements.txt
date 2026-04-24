@@ -1,0 +1,26 @@
+# Temel Framework ve Agent Yapısı
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-hub>=0.1.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+
+# API ve Sunucu
+fastapi>=0.115.0
+uvicorn>=0.31.0
+
+# Vektör Veritabanı ve Embedding
+chromadb>=0.5.0
+sentence-transformers>=3.1.0
+
+# Döküman İşleme (Havacılık PDF'leri için)
+pypdf>=5.0.0
+langchain-text-splitters>=0.3.0
+
+# Arama Motoru (Web araması için)
+tavily-python>=0.5.0
+
+# Ortam Değişkenleri ve Yardımcılar
+python-dotenv>=1.0.1
+pydantic>=2.9.0

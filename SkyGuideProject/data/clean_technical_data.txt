@@ -1,0 +1,511 @@
+010 Air Law
+Kısaltma
+Açılımı
+Ne iş yapar?
+ICAO
+International Civil
+Aviation Organization
+Uluslararası sivil havacılık kurallarını ve standartlarını belirler.
+FAA
+Federal Aviation
+Administration
+ABD’nin sivil havacılık otoritesi; uçuş güvenliği, hava sahası düzenlemesi
+yapar.
+EASA
+European Union
+Aviation Safety Agency
+Avrupa Birliği’nin havacılık emniyeti otoritesi; uçuş, uçak ve pilot
+standartlarını belirler.
+JAA
+Joint Aviation
+Authorities
+Eski Avrupa havacılık otoritesi; EASA’dan önce Avrupa’da ortak düzenleme
+yapıyordu (şimdi dağılmıştır). Türkiye AB üyesi olmadığı için EASA lisansı
+veremiyor. JAA lisansı vermeye devam ediyor.
+IATA
+International Air
+Transport Association
+Havayolu şirketlerini temsil eden uluslararası ticari birlik; biletleme, kargo,
+operasyon standartları belirler.
+Özet:
+ICAO =  küresel standartlar
+FAA =  ABD ‘deki havacılık otoritesi
+EASA =  Avrupa Birliği ‘ndeki havacılık otoritersi
+JAA =  Avrupa’daki eski havacılık otoritersi (EASA öncesi)
+IATA =  havayolu şirketlerinin ticari birliği
+Uçağın ışıkları
+Navigation lights
+
+Uçağın Yapısı
+
+Özetle:
+1) Intake
+havayı al
+2) Compression
+sıkıştır
+3) Combustion
+yak
+4) Exhaust
+Amaç: alınan havayı daha hızlı geriye atmak   >> itki üretmek
+1) Hava girişi (intake):
+Uçağın önündeki motor hava alır. Fanlar bu havayı motorun içine doğru iter.
+2) Sıkıştırma (compression):
+Hava, kompresör bölümünde sıkıştırılır. Bu, havanın basıncını ve sıcaklığını artırır.
+3) Yanma (combustion):
+Sıkıştırılmış hava yanma odasına girer. Burada yakıt (genelde Jet A1) püskürtülür ve ateşlenir. Yanan karışım çok
+hızlı genişler.
+4) Egzoz (exhaust):
+Yüksek hızlı gazlar motorun arkasından dışarı atılır. Newton’un 3. yasasına göre (her etkiye karşı eşit ve zıt bir
+tepki), gazlar arkaya giderken uçağı ileri iter. İşte bu itki kuvvetidir (thrust).
+
+-----
+Piston motor (4 zamanlı)
+---
+Türbin motor vs. Piston motor –  Kıyaslaması
+Özellik
+Türbin Motoru
+Piston Motoru
+Çalışma
+Prensibi
+Gaz türbini (intake – compression –
+combustion – exhaust)
+Sürekli bir yanma var.
+4 zamanlı içten yanmalı motor (silindir + piston ‘un aşağı
+yukarı hareketi). Emme – sıkıştırma – ateşleme - egzoz
+Verimlilik
+Yüksek hız ve irtifada verimli.
+Düşük hız ve kısa mesafede verimli.
+Bakım
+Daha karmaşık, pahalı bakım.
+Daha basit, daha ucuz bakım.
+Kullanım
+Alanları
+Yolcu jetleri, askeri jetler,
+helikopterler, büyük kargo.
+Küçük eğitim uçakları, genel havacılık.
+Yakıt Türü
+Jet yakıtı (Jet A vs.)  (kerosene)
+AVGAS  (AViation GASoline).
+
+Motor Tipi
+Çalışma Özeti
+Avantajları
+Kullanım Alanları
+Turbojet
+Hava → sıkıştır → yak → hızlı egzoz → itki.
+Çok hızlı, süpersonik
+hızlar.
+Savaş uçakları, Concorde gibi
+süpersonik jetler.
+Turbofan
+Jet + büyük fan → türbin, büyük fanı
+döndürür. çoğu itki fan’dan, azı egzoz’dan.
+Sessiz, yakıt
+tasarruflu.
+Yolcu uçakları (B737, A320),
+kargo uçakları.
+Turboprop Türbin, pervane döndürür → pervane itki
+sağlar.
+Düşük hızda, kısa
+pistte verimli.
+Bölgesel uçaklar (ATR72,
+Dash 8), kargo, askeri.
+Turboshaft Türbin, şaft döndürür → şaft helikopterin
+pallerini döndürür.
+Dönme gücü sağlar,
+itki üretmez.
+Helikopterler, gemiler,
+jeneratörler.
+Güzel video:
+https://www.youtube.com/watch?v=e5B5P9Qtrbg
+
+Yolcu:
+jetA (kerosene)
+Parlama noktası geç > daha verimli
+Donma noktası düşük > yüksek irtifalarda uçabiliyoruz
+Eğitim uçakları:
+AVGAS (Aviation Gasoline)
+Taxi:
+rudder pedallarına basarak
+Yolcu uçaklarında nosewheel steering var, ön tekerin açısı değiştiriliyor ve  düşük hızlarda taksi yapmamızı sağlıyor.
+Uçaklar hangi malzemeden yapılır? Neden?
+Uçaklar genellikle şu malzemelerden yapılır:
+Kompozit malzemeler (karbon fiber gibi):
+Hem çok hafif hem de çok sağlamdır. Yakıt tasarrufu sağlar. Yeni nesil uçaklarda sıkça kullanılır.
+Alüminyum:
+Hafif, dayanıklı ve paslanmaya karşı dirençli olduğu için kullanılır.
+Titanyum:
+Çok güçlü ve ısıya dayanıklı olduğu için motor gibi sıcak bölgelerde tercih edilir.
+Çelik:
+Çok dayanıklı olduğu için iniş takımı gibi yüksek baskıya maruz kalan yerlerde kullanılır.
+Neden bu malzemeler seçilir?
+Çünkü uçaklarda hafiflik, dayanıklılık ve emniyet çok önemlidir. Bu malzemeler, uçağın hem güçlü olmasını hem de az
+
+Özetle: ısı kontrolü, bakım kolaylığı ve ekonomik nedenlerle uçaklar beyazdır.
+Güneş ışığını yansıtır:
+Beyaz renk, ısıyı yansıttığı için uçağın fazla ısınmasını önler. Bu, özellikle yerde park halindeyken önemlidir.
+Kusurları kolay gösterir:
+Çatlak, yağ sızıntısı veya hasarlar beyaz yüzeyde daha kolay fark edilir. Bu da bakım ve güvenlik için avantaj sağlar.
+Boyama maliyeti ve ağırlığı azdır:
+Beyaz boya genelde daha ucuzdur ve uçak gövdesinde fazladan ağırlık oluşturmaz.
+Zamanla rengini kaybetmez:
+Beyaz, güneşten en az etkilenen renktir. Uçağın dışı uzun süre temiz ve yeni görünür.
+İkinci el değeri yüksektir:
+Uçak boydan boya beyazsa, farklı hava yollarına satıldığında yeniden boyamak daha kolay olur.
+Uçak Camları Neden Ovaldir?
+Basınç daha dengeli dağılır:
+Uçaklar yüksek irtifada uçarken iç ve dış basınç farkı oluşur. Oval camlarda köşe olmadığı için bu basınç düzgün dağılır ve
+çatlama riski azalır.
+Aviyonik Sistemler:
+(Aviation Electronics)
+PFD & ND
+Navigation systems: ex: GPS
+TCAS  ve GPWS
+Weather radar
+FDR & CVR
+Hidrolik sistemler:
+sıvı basıncı kullanarak büyük kuvvetler üretilir.
+İniş takımı, flaplar, frenler ve kumanda yüzeyleri gibi parçaların daha kolay hareketi ettirilmesini sağlar.
+Güçlü ve güvenilir olduğu için uçakta sıkça kullanılır.
+Mineral oil – water
+(purple)
+
+kokpitte temel 6 gösterge nelerdir? ne işe yarar?
+Air Speed Indicator:
+Hız göstergesi
+Pitot tube ve static port’lar sayesinde
+Yani total – statik = dinamiği algılayıp hız gösteriyo
+Attitude Indicator
+Uçağın ufuk çizgisine göre pozisyonu
+Pitch ve bank angle
+Altimeter: (static port)
+Set ettiğimiz basınç seviyesine göre dikey mesafemizi gösterir
+Take off landing düşük irtifalarda  >> QNh kullanılır
+Transition Alt. Üstünde tüm uçaklar 1013 standard basınca set eder.
+Heading Indicatior:
+Uçağın yönünü gösterir
+Vertical Speed Indicatior: (static port)
+Ft/min cinsinden Dikey hızımızı gösterir
+Turn Co-ordinator:
+Koordineli dönüş yapmamızı sağlar
+Ordaki top nereye rudder basmamız gerektiğini gösterir.
+
+PFD Primary flight display:
+yolcu uçaklarında bu 6 temel gösterge PFD’nin içinde kompakt bir şekilde görülebiliyor.
+ND Navigation Display:
+navigasyon ve harita bilgileri.
+Fly By Wire Nedir?
+Pilotluğun verdiği kumandalar elektronik sinyallere dönüştürülür ve uçağın bilgisayarına iletilir.
+Uçağın bilgisayarı bu komutları kontrol yüzeylerine aktarır.
+
+Her uçuş öncesi Uçağın ağırlığı ve Ağırlık merkezi konumu hesaplanır:
+Ağırlık Limitleri
+Max. Take Off Mass:
+üstünde yüklersek kalkamaz. Pist yeterli gelmeyebilir.
+Max Landing Mass:
+üstünde inmeye kalkarsak > iniş takımı hasar görebilir  . Pist yeterli gelmeyebilir.
+Ağırlık merkezi limitleri (CG Limits)
+Forward Limit:
+CG ön limitin önündeyse > fil oturdu > lövye ağırlaşır burun kalkmaz.
+Aft limit:
+CG arka limitin gerisindeyse > kuyruk çarpması riski.
+
+Take Off Hızları
+V1:
+take off decision speed
+Tek motor kaybı
+V1 üzerindeysen kalk
+> step on alive > rudder bas > pist merkez hattında tutup take off yap
+V1 altındaysan take off u iptal et
+> reverse thrust + ground spoiler + brakes
+Vrotate:
+Lövyeyi çekmeye başlayıp uçağın burnunu kaldırdığımız hız
+V2:
+take off safety speed
+Motor kaybı yaşasak bile bu süratin üstünde emniyetli tırmanabiliriz.
+uçağın performansı neye bağlı? yoğunluk basınç sıcaklık nasıl etkiler?
+Yoğunluk arttıkça
+take off & landing perf artar.
+Daha iyi lift & thrust
+Yüksek basınç 
+Soğuk hava 
+Kuru hava 
+
+Tailwind:
+cruise’da işimize yarar. Ground speed artar > uçuş süresi kısalır > yakıt sarf. azalır.
+Crosswind take off ya da landing de neye sebep olur?
+Yan rüzgardan kaynaklanan yaw hareketini Rudder basarak düzeltmemiz gerekir.
+Take off ta headwind bir anda tailwind e dönerse (windshear) naparsın?
+Windshear uyarısı
+V1 üstünde devam  / V1 altında dur
+Uçaklar Ne Kadar Yüksekten Uçar?
+Yolcu uçakları yaklaşık 40bin feet (~13km)
+Üstünde yoğunluk çok düşüyor > turbofan motor verimi azalıyor
+Eğitim uçakları > DA-20 için max yaklaşık 10000 ft > üstünde piston motor verimi azalıyor.
+Uçaklar neden yüksekten uçar?
+Yüksek irtifada hava yoğunluğu daha az olduğu için Drag az oluyor. Yakıt sarfiyatı azalıyor.
+
+Kalktığımız ve gideceğimiz meydanın meteorolojik şartlarına bakılıyor. Rota üzeri meteorolojik koşullar inceleniyor ve
+rota buna göre planlanıyor. Divert edilecek meydanlar belirleniyor.
+Yakıt planlaması yapılıyor. Emniyet için ek yakıtlar alıyoruz.  Çünkü beklenmedik meteorolojik koşullar, beklemeler ya da
+divert durumları daha fazla yakmamıza sebep olabilir.
+Havalimanı departure ve arrival chart larına göre ayrılıyoruz ya da yaklaşıyoruz.
+SID chart:
+Standart Instrument Departure
+STAR chart:
+Standard Terminal Arrival Route
+040 Human Performance and Limitations
+Hipoksi Nedir?
+Hipoksi, vücut dokularının yeterli oksijen alamaması durumudur.
+Yüksek irtifada oksijen azaldıkça, hipoksi riski artar → bu yüzden kabin basıncı 6000-8000 ft aralığına sabitlenir. Basınç
+kaybı gibi acil durumlarda oksijen maskesi kullanılır.
+Uçak içi basınçlandırma
+Ticari uçaklarda kabin basıncı, genellikle deniz seviyesinden 6.000–8.000 feet (1800–2400 metre) yükseklik arasındaki bir
+basınca ayarlanır. Yani uçak 35.000 feet’te (10.000 m) uçsa bile, içerideki basınç bir dağ köyündeki gibi hissedilir.
+Yolcuların ve ekibin rahat nefes alabilmesi ve oksijen yetmezliği (hipoksi) yaşamaması için 6000-8000 ft aralığı kullanılr.
+Basınçlandırma problemi
+Kokpitteki özel oksijen maskeleri takılır.
+İnsanların rahat nefes alabileceği emniyetli bir irtifaya alçalmak gerekir. Kuleye bilgi verilir.
+Basınçlandırma problemi algılanınca kabindeki oksijen maskeleri de otomatik olarak aşağı düşer.
+Disoryantasyon Nedir?
+Disoryantasyon, havacılıkta pilotun konum, hareket veya denge algısını kaybetmesi durumudur.
+Örneğin, pilot düz uçtuğunu sanabilir ama aslında dönüyor olabilir.
+Genellikle gece, bulut içinde veya görüş zayıfken yaşanır ve tehlikeli olabilir.
+
+Basınç, sıcaklık, yoğunluk irtifayla nasıl değişir?
+İrtifa arttıkça basınç azalır, yoğunluk azalır.
+Sıcaklık da azalır. Standart atmosferde her 1000 ft’te 2C azalıyor.
+Relative Humidity (Bağıl Nem)
+Havanın içindeki gerçek su buharı miktarı / taşıyabileceği max. Su buharı miktarı  x 100%
+8g / 10g = 80%
+100% bağıl neme ulaşırsa  > yoğuşma > sis / bulut
+Bulut nasıl oluşur?
+Hava yükselip 100% bağıl neme ulaşır
+> yoğuşma
+> su buharı su damlacıklarına dönüşür
+> beyaz beyaz bulut olarak görürürüz
+
+Cumulonimbus:
+şiddetli türbülans & buzlanma 
+kaçınmak lazım > weather radar > sarı turuncu kırmızı
+Türbülans nedir?
+Türbülans Tanımı:
+bozulmuş hava akışı. (disturbed air)
+Daha önceden tahmin edilen türbülans alanları Significant Weather Chart’lar ile rapor ediliyor. Rota ona göre
+planlanıyor.
+
+Clear Air Turbulence (CAT) → bulutsuz, açık havada. Jetstream’lerin orada oluşabilir. (jetstream: yüksek irtifada 200-300
+kt’lık çok hızlı rüzgarların etrafındaki hava akışını bozmasından kaynaklanıyor ve CAT yaratabiliyor)
+Thermal (Convective) Turbulence → sıcak seyrek havanın yükselmesinden dolayı. (cumulonimbus bulutlarında şiddetli
+türbülans oluyor.)
+Mechanical Turbulence → dağ, bina gibi engellere çarpan rüzgârdan.
+Wake Turbulence → başka uçakların arkasında oluşan vortekslerden.
+Wind shear nedir?
+Rüzgar kesmesi ya da rüzgar makası:
+Rüzgarın yönü veya şiddetindeki ani değişim.
+Özellikle düşük hızlarda, kalkış ve son yaklaşma esnasında tehlikelidir. Rüzgarın yönü veya şiddeti ani değişince, uçakta
+ani hız ve irtifa kayıpları olabilir.
+
+Yüksek irtifadaki 60 kt ve üzeri hızlı rüzgarlar. Ortalama 100-150 kt.
+Genelde batıdan doğuya. (Ama istisnai olarak sadece yazın, Asya’nın güneyinde doğudan batıya giden bir jetstream var.
+Güney asya ve hint okyanusu arasındaki sıcaklık farkından kaynaklanıyor.)
+Jetstream’ler genelde batıdan doğuya olduğu için, batıdan doğuya olan uçuşlar daha kısa sürüyor. Çünkü kuyruk rüzgarı
+ground speed’imizi arttırıyor. Doğudan batıya olan uçuşlar ise daha uzun sürüyor, kafa rüzgarı ground speed’imizi
+düşürüyor.
+Clear Air Turbulence (Açık hava türbülansı)
+Clear Air Turbulence (CAT) → bulutsuz, açık havada. Jetstream’lerin orada oluşabilir. (jetstream: yüksek irtifada 200-300
+kt’lık çok hızlı rüzgarların etrafındaki hava akışını bozmasından kaynaklanıyor ve CAT yaratabiliyor)
+Significant weather chart’larda rapor edilir.
+
+1 ft Kaç Metre?
+30cm = 0.3m
+1m kaç ft
+1m = 3.3 ft
+1nm = 1.8km
+1kt = 1.8km/h
+100 mil kaç km' dir?
+180 km
+100 knot kaç km/h?
+180 km/h
+İki enlem arası 60 nm yani 111 km
+İki meridyen arası 4 dk
+Heading ana ve ara yönler.
+
+VOR
+VOR:
+VHF Omnidirectional Range → yön bulma radyo istasyonu.
+Uçağın hangi manyetik doğrultuda (radial) olduğunu gösterir → yön bulmada kullanılır
+ILS
+ILS:
+Instrument Landing System → aletli iniş sistemi.
+Pist başına hassas bir şekilde yaklaşmamızı sağlar. Localizer ve Glideslope ‘tan oluşur. → Localizer sinyalleri yatay
+rehberlik, Glideslope sinyalleri dikey rehberlik sağlar. Ve uçağın piste hem yatak hem dikey olarak doğru şekilde
+yaklaşmasını sağlar.
+Düşük görüşte emniyetli iniş sağlar.
+
+Sadece yatay rehberlik
+Ex: VOR yaklaşması
+Hassas yaklaşma (Precision approach)
+Hem yatay hem dikey rehberlik
+ILS  (CAT I, CAT II, CAT III)
+Localiser: yatay rehberlik
+Glide slope: dikey rehberlik
+
+Wake turbulence nedir? Ne gibi önlemler alınıyor?
+kanat ucunda oluşan vortex’lerin uçağın arkasında bıraktığı türbülanslı akış.
+ATC uçaklar arasında mesafe ve süre ayrımı sağlıyor.
+Kara kutu kaç tane var? İşlevileri? Renkleri?
+Turuncu renkteler, doğada rahat bulunabilmeleri için.
+Cockpit voice recorder:
+kokpit içi / kokpite gelen giden konuşmaları kaydeder
+Flight Data recorder:
+uçuş bilgilerini kaydeder (hız, irtifa, heading, pitch - bank angle, konum  ...)
+Emergency conditions nelerdir?
+Motor arızası, kuş çarpması, basınç kaybı, hidrolik arızası, yangın/duman, kontrol yüzeyleri arızası, iniş takımı arızası, tıbbi
+acil durum (yolcunun kalp krizi geçirmesi vb.)
+
+Havacılıkta SOP, Standard Operating Procedure yani Standart Operasyon Prosedürü anlamına gelir.
+SOP, pilotların uçağı güvenli ve düzenli şekilde uçurmak için takip etmesi gereken yazılı kurallar ve adımlardır.
+checklist lerin amacı ne?
+Checklist, pilotların yapmaları gereken adımları unutmaması için kullanılır.
+Her şeyin doğru sırayla ve eksiksiz yapıldığından emin olunmasını sağlar.
+Standardı sağlar, hataları azaltır. Ekip koordinasyonunu güçlendirir.
+
+Uçak nasıl uçar? Uçağa etki eden 4 kuvvet
+Thrust:
+itki
+Drag:
+sürükleme
+Lift:
+taşıma
+Weight:
+ağırlık
+Sabit irtifa ve sabit hızda uçtuğumuzda kabaca; Lift Weight’i dengeler, Thrust Drag’i dengeler diyebiliriz. Lift’in Weight’i
+dengelemesi sabit irtifada uçmamızı, Thrust’ın Drag’i dengelemesi de sabit hızda uçmamızı sağlar.
+Düz uçuşta Thrust Drag’den fazla olursa uçak ivmelenir. Drag Thrust’tan fazla olursa uçak yavaşlar.
+Sabit hızda tırmanışta, Thrust Drag’den fazladır.
+Sabit hızda alçalışta, Drag Thrust’tan fazladır.
+5 yaşındaki çocuğa anlat
+1) Kağıt uçak
+2) Elini camdan dışarı çıkarıp açı arttırılır.
+
+Kanadın üstünde hava akışı daha hızlı: dinamik basınç fazla, statik basınç az.
+Kanadın altındaki ve üstündeki basınç farkı Lift kuvvetini yaratıyor.
+kanatlar hava akışı sayesinde lift üretir, bu cümle Lift formülünü özetliyor:
+L  =  ½ ρ V2  cL  S
+ρ (rho):
+yoğunluk
+hız
+cL :
+taşıma katsayısı   (kanat yapısı ve hücum açısına bağlı)
+kanat alanı
+Drag nedir ?
+sürükleme kuvveti... uçağa çarpan hava akışı sürükleme yetir... gidiş istikametinin tersine oluşur.
+Parasite Drag: hızdan kaynaklanır.
+Induced Drag: hücum açısından ve dolayısıyla kanat ucu vortex’lerinden kaynaklanır. (vortex’leri dolayısıyla drag’i
+azaltmak için bazı uçaklarda winglet kullanılır. Winglet vortex’leri azaltır, drag’i azaltır, dolayısıyla yakıt sarfiyatını azaltır.)
+
+Gövdenin(fuselage) yapısı > mermi gibi
+Kanatları ince tasarlamak (leading edge e çarpan hava azalsın)
+Winglet vortex’leri engeller, drag’i azaltır.
+Vortex nedir?
+Kanat ucu girdapları
+Kanadın altından üstüne yani yüksek basınçtan alçak basınca gitmek isteyen hava
+winglet ne işe yarar?
+Vortex i engeller
+Drag i azaltır
+yakıt sarfiyatını azaltır
+
+vortex’lerin arkada bıraktığı türbülanslı akış
+ATC > mesafe ya da dakika ayrımı sağlar
+stall nedir? nasıl çıkılır?
+Stall’un sebebi:
+kritik hücum açısı (yaklaşık 16°) ‘nin aşılması.
+Stall’un sonuçları:
+Hava akışı kanadın üstünde tutunamaz. Ani lift kaybı, drag artışı yaşanır. Uçağın hızı azalır. Uçak
+havada tutunamaz.
+Stall’dan çıkış:
+Önce lövye ileri itilir (hücum açısı azaltılır.), sonra gaz açılır ve uçağın emniyetli hızı yakalaması
+sağlanır. (özetle stick forward, throtte forward).
+
+
+
+Flap:
+Kamburluk + kanat alanı artırır.
+düşük hızda lift sağlar.
+Daha düşük hızda dolayısıyla daha kısa mesafe take off & landing yapmamızı sağlar.
+Slat:
+Kanadın ön kısmında uzayıp boşluk yaratır
+Dar boşluktan geçen hava akışı kanat üstünde hızlanır > lift artar
+Daha düşük hızda dolayısıyla daha kısa mesafe take off & landing yapmamızı sağlar.
+Spoiler:
+1) Roll spoiler: aileronla senktronize roll a yardım
+2) Speed brakes: havada yavaşlatmak simetrik
+3) Ground spoiler: nerdeyse 90 açılıp landing dist. kısaltır
+
+Yatay stabilize & dikey stabilize:
+uçağın stabil uçmasını sağlar
+Yatay stabilize:
+büyük uçaklarda yatay stabilizenin açısı değişir ve pitch trim sağlar.
+Uçaklar Havada Nasıl Fren Yapar, Yerde Nasıl Fren Yapar?
+Havada:
+speed brake’ler ve flap’ler drag yaratır
+Yerde:
+Ground spoiler + reverse thrust + brakes
+
+VFR: visual flight rules - görerek uçuş kuralları
+Harf
+Okunuş (Fonetik)
+Alfa
+Bravo
+Charlie
+Delta
+Echo
+Foxtrot
+Golf
+Hotel
+India
+Juliett
+Kilo
+Lima
+Mike
+November
+Oscar
+Papa
+Quebec
+Romeo
+Sierra
+Tango
+Uniform
+Victor
+Whiskey
+X-ray
+Yankee
+Zulu
+
+Hayati tehlike olan durumlarda kullanılır.
+Uçakta yangın, motor kaybı, kontrol kaybı gibi.
+Örnek:
+“Uçuş sırasında motor durdu, denize mecburi iniş yapacağım.”
+Pilot: “MAYDAY, MAYDAY, MAYDAY, TC-ABC engine failure, ditching near coast.”
+PANPAN
+Acil ama hayati olmayan durumlarda kullanılır.
+Teknik arıza, hasta yolcu gibi.
+Örnek:
+“Yolcuda göğüs ağrısı var, en yakın meydana iniş istiyorum.”
+Pilot: “PANPAN, PANPAN, PANPAN, TC-ABC, medical emergency on board, request diversion.”
+092 IFR Communications
+IFR: instrument flight rules - aletli uçuş kuralları
+
+Airbus ve Boeing en bilindik dar gövde ve geniş gövde uçak tiplerinin temel özellikleri yaklaşık olarak bilinebilir. Ezbere
+değil de bir fikir sahibi olunacak şekilde.
+Görünüşleri, arasındaki farklar, model uçak üzerinden ayırt edebilecek seviyeye gelebilmek
+Boyutları
+Maksimum Kalkış Ağırlığı
+Yolcu kapasitesi
+yakıt yakıt kapasitesi
+menzili, nereye kadar uçabildikleri
+take off rotation speed, approach speed vs.
+Eğitim uçakları hakkında temel bilgi edinilebilir., Diamond DA-20, Cessna C-172, Diamond DA-42 gibi
+Airbus ve Boeing Farkları?
+Fly by wire sistemi...

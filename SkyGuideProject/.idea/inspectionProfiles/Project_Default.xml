@@ -1,0 +1,32 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="12">
+            <item index="0" class="java.lang.String" itemvalue="langchain-community" />
+            <item index="1" class="java.lang.String" itemvalue="openai" />
+            <item index="2" class="java.lang.String" itemvalue="sse_starlette" />
+            <item index="3" class="java.lang.String" itemvalue="fastapi" />
+            <item index="4" class="java.lang.String" itemvalue="langchain-openai" />
+            <item index="5" class="java.lang.String" itemvalue="langserve" />
+            <item index="6" class="java.lang.String" itemvalue="langchain" />
+            <item index="7" class="java.lang.String" itemvalue="langchain-core" />
+            <item index="8" class="java.lang.String" itemvalue="python-dotenv" />
+            <item index="9" class="java.lang.String" itemvalue="langchain-text-splitters" />
+            <item index="10" class="java.lang.String" itemvalue="langchain_chroma" />
+            <item index="11" class="java.lang.String" itemvalue="langchain-chroma" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="langgraph.checkpoint.sqlite" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

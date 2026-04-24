@@ -1,0 +1,119 @@
+﻿@using Avialedge_Project.Models
+@model ChatbotViewModel
+
+<div class="container-fluid p-0" style="height: 100%; overflow: hidden; position: relative;">
+    <div class="row g-0 h-100">
+        <div class="col-md-3 col-lg-2 h-100 glass-panel border-0 rounded-0" style="background: rgba(255, 255, 255, 0.1) !important;">
+            @{
+                ViewBag.SelectedId = Model.SelectedChatId;
+            }
+            <partial name="~/Views/Shared/PartialViews/_ChatSidebar.cshtml" model="Model.SidebarHistory" />
+        </div>
+
+        <div class="col-md-9 col-lg-10 d-flex flex-column h-100">
+            <div class="d-flex align-items-center px-4 py-2 navbar-main shadow-sm" style="min-height: 60px;">
+                <i class="fas fa-robot text-white me-2"></i>
+                <h6 class="mb-0 fw-bold text-white">SkyGuide AI | <span class="fw-normal opacity-75">Havacılık Asistanı</span></h6>
+            </div>
+
+            <div id="chat-window" class="flex-grow-1 p-4" style="overflow-y: auto;">
+                <div class="container-fluid">
+                    <div class="row justify-content-center">
+                        <div class="col-xl-10 col-xxl-9" id="chat-messages">
+
+                            @if (Model.ChatHistory == null || !Model.ChatHistory.Any())
+                            {
+                                <div class="text-center my-5 animate__animated animate__fadeIn">
+                                    <i class="fas fa-paper-plane fa-3x text-white-50 mb-3"></i>
+                                    <h3 class="text-white fw-bold">Selam, @Context.Session.GetString("UserName")!</h3>
+                                    <p class="text-white-50 fs-5">Bugün havacılık hakkında neyi merak ediyorsun?</p>
+                                </div>
+                            }
+
+                            @foreach (var chat in Model.ChatHistory ?? new List<ChatMessage>())
+                            {
+                                <div class="user-bubble mb-5 d-flex flex-column align-items-end animate__animated animate__fadeInRight">
+                                    <div class="px-4 py-3 text-white shadow-sm fw-bold" style="background: var(--primary-color); border-radius: 20px 20px 0 20px; max-width: 80%; font-size: 1.1rem;">
+                                        @chat.Question
+                                    </div>
+                                    <small class="text-white-50 mt-1">@chat.Timestamp.ToString("HH:mm")</small>
+                                </div>
+
+                                <div class="ai-bubble mb-5 d-flex flex-column align-items-start animate__animated animate__fadeInLeft">
+                                    <div class="d-flex align-items-center mb-2 text-white">
+                                        <i class="fas fa-plane-departure me-2"></i><strong class="fs-5">SkyGuide AI</strong>
+                                    </div>
+                                    <div class="bg-light p-4 shadow-sm markdown-content w-100 text-dark" style="border-radius: 0 20px 20px 20px; border-left: 8px solid #4834d4; font-size: 1.15rem; line-height: 1.6;">
+                                        @chat.Answer
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-4 bg-transparent">
+                <div class="container-fluid">
+                    <div class="row justify-content-center">
+                        <div class="col-xl-10 col-xxl-9">
+                            <div id="loading-status" class="d-none mb-2 ms-3">
+                                <div class="badge bg-dark text-white px-3 py-2" style="font-size: 0.9rem;">
+                                    <i class="fas fa-brain fa-fade me-2 text-warning"></i> SkyGuide AI düşünüyor...
+                                </div>
+                            </div>
+
+                            <form asp-action="Ask" method="post" id="chat-form">
+                                <input type="hidden" name="sidebarId" value="@(Model.SelectedChatId ?? 0)" />
+                                <div class="input-group shadow-lg" style="border-radius: 30px; overflow: hidden; border: 2px solid #4834d4;">
+                                    <input type="text" name="question" autocomplete="off" class="form-control border-0 px-4 py-3 fs-5" placeholder="Havacılık hakkında bir soru sorun..." required />
+                                    <button type="submit" class="btn btn-primary px-5" id="send-btn">
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const chatWindow = document.getElementById("chat-window");
+            const chatForm = document.getElementById("chat-form");
+            const statusText = document.getElementById("loading-status");
+            const sendBtn = document.getElementById("send-btn");
+
+            // Markdown Render
+            document.querySelectorAll('.markdown-content').forEach(el => {
+                if (el.textContent.trim()) {
+                    el.innerHTML = marked.parse(el.textContent.trim());
+                }
+            });
+
+            // Otomatik Kaydırma
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+
+            // Form Gönderimi
+            chatForm.addEventListener("submit", function () {
+                sendBtn.disabled = true;
+                sendBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+                if (statusText) statusText.classList.remove("d-none");
+                chatWindow.scrollTop = chatWindow.scrollHeight;
+            });
+        });
+
+        function confirmDelete(chatId) {
+            if (confirm("Bu sohbeti silmek istediğinize emin misiniz?")) {
+                fetch(`/Chatbot/DeleteChat/${chatId}`, { method: 'POST' })
+                .then(r => r.json())
+                .then(data => { if(data.success) window.location.href = '/Chatbot/Index'; });
+            }
+        }
+    </script>
+}

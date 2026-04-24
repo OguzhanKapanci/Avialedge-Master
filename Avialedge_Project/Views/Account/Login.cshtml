@@ -1,0 +1,55 @@
+﻿@{
+    Layout = null; // Login sayfası ana layout'tan bağımsız olabilir
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        body {
+            background: #f4f7f6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .login-card {
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            background: white;
+            padding: 40px;
+            width: 400px;
+        }
+
+        .btn-primary {
+            background: #2575fc;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h2 class="text-center mb-4">Avialedge Login</h2>
+        <form asp-action="Login" method="post">
+            <div class="mb-3">
+                <label>E-posta</label>
+                <input type="email" name="email" class="form-control" placeholder="admin@avialedge.com" required />
+            </div>
+            <div class="mb-3">
+                <label>Şifre</label>
+                <input type="password" name="password" class="form-control" placeholder="••••••" required />
+            </div>
+            @if (ViewBag.Error != null)
+            {
+                <div class="alert alert-danger py-2">@ViewBag.Error</div>
+            }
+            <button type="submit" class="btn btn-primary w-100 py-2">Giriş Yap</button>
+        </form>
+        <div class="text-center mt-3">
+            <small>Hesabın yok mu? <a asp-action="Register">Kayıt Ol</a></small>
+        </div>
+    </div>
+</body>
+</html>

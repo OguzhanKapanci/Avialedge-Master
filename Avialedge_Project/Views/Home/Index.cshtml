@@ -1,0 +1,44 @@
+﻿@model Avialedge_Project.Models.HomeViewModel
+
+<div class="container mt-5">
+    <div class="glass-panel text-center p-5 mb-5">
+        <h1 class="display-4 hero-title">
+            <i class="fas fa-plane-departure"></i> @Model.HeroTitle
+        </h1>
+        <p class="lead mt-3 hero-description">
+            @Model.HeroDescription
+        </p>
+        <hr class="my-4 divider">
+        <p class="hero-sub-description">
+            @Model.HeroSubDescription
+        </p>
+
+        <div class="mt-4">
+            @if (Context.Session.GetInt32("UserId") != null)
+            {
+                <a asp-controller="Chatbot" asp-action="Index" class="btn btn-main btn-lg px-5">
+                    <i class="fas fa-robot"></i> SkyGuide AI'ı Başlat
+                </a>
+            }
+            else
+            {
+                <a asp-controller="Account" asp-action="Login" class="btn btn-main btn-lg px-5">
+                    <i class="fas fa-sign-in-alt"></i> Hemen Giriş Yap ve Başla
+                </a>
+            }
+        </div>
+    </div>
+
+    <div class="row mt-5 text-center">
+        @foreach (var feature in Model.Features)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="glass-panel h-100 p-4 animate__animated animate__fadeInUp" style="animation-delay: @feature.Delay;">
+                    <i class="fas @feature.Icon fa-3x mb-3 feature-icon"></i>
+                    <h5 class="fw-bold card-title">@feature.Title</h5>
+                    <p class="small card-text">@feature.Description</p>
+                </div>
+            </div>
+        }
+    </div>
+</div>
