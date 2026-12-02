@@ -1,11 +1,9 @@
-from langchain_openai import ChatOpenAI
+from config import get_llm
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
-from dotenv import load_dotenv
 
-load_dotenv()
 
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+llm = get_llm()
 
 # --- GÜNCELLENMİŞ PROMPT ---
 system_prompt = """Sen profesyonel bir Havacılık Teknik Danışmanı ve Mülakat Koçusun. 

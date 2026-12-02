@@ -15,6 +15,15 @@ namespace Avialedge_Project.Data
         {
             base.OnModelCreating(modelBuilder);
 
+            // Kullanıcı tablosu: uzunluk sınırları ve e-posta tekilliği (DB seviyesinde)
+            modelBuilder.Entity<User>(e =>
+            {
+                e.Property(u => u.Name).HasMaxLength(100);
+                e.Property(u => u.Email).HasMaxLength(256);
+                e.Property(u => u.Password).HasMaxLength(256);
+                e.HasIndex(u => u.Email).IsUnique();
+            });
+
             // ChatMessage ile User arasındaki ilişkiyi MÜHÜRLE
             modelBuilder.Entity<ChatMessage>()
                 .HasOne(m => m.User)

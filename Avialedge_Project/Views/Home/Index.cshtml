@@ -1,4 +1,7 @@
-﻿@model Avialedge_Project.Models.HomeViewModel
+﻿@model HomeViewModel
+@{
+    ViewData["Title"] = "Ana Sayfa";
+}
 
 <div class="container mt-5">
     <div class="glass-panel text-center p-5 mb-5">
@@ -14,7 +17,7 @@
         </p>
 
         <div class="mt-4">
-            @if (Context.Session.GetInt32("UserId") != null)
+            @if (User.Identity?.IsAuthenticated == true)
             {
                 <a asp-controller="Chatbot" asp-action="Index" class="btn btn-main btn-lg px-5">
                     <i class="fas fa-robot"></i> SkyGuide AI'ı Başlat

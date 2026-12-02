@@ -1,42 +1,56 @@
+"""
+Havacılık PDF'lerini RAG için temiz .txt dosyalarına çevirir.
+
+Kullanım:
+    python data_cleaner.py "data/SKYTEST_SınavKılavuzu(AYJET).pdf"
+    python data_cleaner.py girdi.pdf -o data/clean_girdi.txt --margin 75
+
+Çıktı verilmezse data/clean_<pdf adı>.txt dosyasına yazar.
+Gereksinim: pip install pymupdf
+"""
+import argparse
+from pathlib import Path
+
 import fitz  # PyMuPDF
-import os
+
+import config
 
 
-def clean_aviation_pdf(input_path, output_txt_path):
-    # PDF'i aç
-    doc = fitz.open(input_path)
+def clean_aviation_pdf(input_path: Path, output_path: Path, margin: float = 75) -> None:
+    """Her sayfanın üst/alt kenar boşluğunu (başlık, alt bilgi, sayfa no) atarak metni çıkarır."""
+    print(f"İşlem başlıyor: {input_path}")
     full_text = []
 
-    print(f"İşlem başlıyor: {input_path}")
+    with fitz.open(input_path) as doc:
+        for page_num, page in enumerate(doc):
+            rect = page.rect
+            # Üstten ve alttan `margin` pikseli görmezden gel (yazar adı, site adı, sayfa no)
+            content_box = fitz.Rect(0, margin, rect.width, rect.height - margin)
+            text = page.get_text("text", clip=content_box)
 
-    for page_num, page in enumerate(doc):
-        # Sayfa boyutlarını al
-        rect = page.rect
+            # İlk sayfalardaki içindekiler bölümünü atla
+            if "İçindekiler" in text and page_num < 3:
+                continue
 
-        # --- MÜHENDİSLİK AYARI (KIRPMA) ---
-        # Rect(sol_x, ust_y, sag_x, alt_y)
-        # Üstten 75, alttan 75 pikseli tamamen görmezden geliyoruz.
-        # Bu alanlar "Gençer Güleryüz", "atpl.tv" ve sayfa numaralarının olduğu yerler.
-        content_box = fitz.Rect(0, 75, rect.width, rect.height - 75)
+            # Çok kısa satırları (link kalıntıları, tek karakterler) at
+            lines = [line.strip() for line in text.split("\n") if len(line.strip()) > 2]
+            full_text.append("\n".join(lines))
 
-        # Sadece bu kutu içindeki metni al
-        text = page.get_text("text", clip=content_box)
-
-        # İçindekiler sayfasını (genelde ilk 1-2 sayfa) atlamak istersen:
-        if "İçindekiler" in text and page_num < 3:
-            continue
-
-        # Temizlik: Gereksiz boş satırları ve link kalıntılarını filtrele
-        lines = text.split('\n')
-        cleaned_lines = [line.strip() for line in lines if len(line.strip()) > 2]
-
-        full_text.append("\n".join(cleaned_lines))
-
-    # Temizlenmiş veriyi TXT olarak kaydet (RAG için en verimli format)
-    with open(output_txt_path, "w", encoding="utf-8") as f:
-        f.write("\n\n".join(full_text))
-
-    print(f"Başarıyla tamamlandı! Temiz veri burada: {output_txt_path}")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text("\n\n".join(full_text), encoding="utf-8")
+    print(f"Tamamlandı: {output_path}")
 
 
-clean_aviation_pdf("data/SKYTEST_SınavKılavuzu(AYJET).pdf", "data/clean_SKYTEST_SınavKılavuzu(AYJET).txt")
+def main() -> None:
+    parser = argparse.ArgumentParser(description="PDF'i RAG için temiz metne çevirir.")
+    parser.add_argument("pdf", type=Path, help="Girdi PDF dosyası")
+    parser.add_argument("-o", "--output", type=Path, help="Çıktı .txt dosyası")
+    parser.add_argument("--margin", type=float, default=75, help="Üst/alt kırpma (piksel), varsayılan 75")
+    args = parser.parse_args()
+
+    output = args.output or config.DATA_DIR / f"clean_{args.pdf.stem}.txt"
+    clean_aviation_pdf(args.pdf, output, args.margin)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,14 +1,20 @@
-﻿namespace Avialedge_Project.Models
+﻿using System.Text.Json.Serialization;
+
+namespace Avialedge_Project.Models
 {
+    // Python SkyGuide API'nin /ask cevabı (SkyGuideProject/main.py -> ChatResponse)
     public class SkyGuideResponse
     {
-        public SkyGuideResponse()
-        {
-            VisitedNodes = new List<string>(); // Liste null olmasın diye boş başlatıyoruz
-        }
-        public string Question { get; set; }
-        public string Answer { get; set; }
+        [JsonPropertyName("question")]
+        public string? Question { get; set; }
+
+        [JsonPropertyName("answer")]
+        public string? Answer { get; set; }
+
+        [JsonPropertyName("loop_step")]
         public int LoopStep { get; set; }
-        public List<string> VisitedNodes { get; set; }
+
+        [JsonPropertyName("visited_nodes")]
+        public List<string>? VisitedNodes { get; set; } = new();
     }
 }

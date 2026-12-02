@@ -1,9 +1,7 @@
-from langchain_openai import ChatOpenAI
+from config import get_llm
 from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field
 from typing import Literal
-from dotenv import load_dotenv
-load_dotenv()
 
 class RouteQuery(BaseModel):
     """Kullanıcı sorusunu en alakalı veri kaynağına yönlendirir."""
@@ -12,7 +10,7 @@ class RouteQuery(BaseModel):
         description="Kullanıcı sorusuna göre web araması mı yoksa vektör veritabanı mı seçilmeli?"
     )
 
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+llm = get_llm()
 structured_llm_router = llm.with_structured_output(RouteQuery)
 
 system_prompt = """Sen, havacılık mülakat süreçleri ve teknik pilotaj eğitimi konusunda uzman bir Karar Verici/Yönlendiricisin. 

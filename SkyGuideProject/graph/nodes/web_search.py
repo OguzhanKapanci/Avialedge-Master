@@ -1,34 +1,32 @@
 from typing import Any, Dict
+
 from langchain_community.tools.tavily_search import TavilySearchResults
-from langchain_core.documents import Document  # Güncel kütüphane yolu
+from langchain_core.documents import Document
+
+import config
 from graph.state import GraphState
 
-# Tavily aracını başlatıyoruz. k=3 idealdir, maliyeti ve context'i şişirmez.
-web_search_tool = TavilySearchResults(k=3)
+# Az sonuç = düşük maliyet ve kısa context
+web_search_tool = TavilySearchResults(k=config.WEB_SEARCH_RESULTS)
 
 
 def web_search(state: GraphState) -> Dict[str, Any]:
-    """
-    Belgeler yetersiz kaldığında internet üzerinden güncel bilgiyi çeker.
-    """
+    """Belgeler yetersiz kaldığında internet üzerinden güncel bilgiyi çeker."""
     print("---DÜĞÜM: WEB ARAMASI (TAVILY) DEVREDE---")
 
     question = state["question"]
-    documents = state.get("documents", [])  # Liste boşsa hata vermez, boş liste döner
+    documents = list(state.get("documents") or [])
 
-    # Tavily araması yapılıyor
-    tavily_results = web_search_tool.invoke({"query": question})
+    results = web_search_tool.invoke({"query": question})
 
-    # Gelen içerikleri birleştirip tek bir döküman haline getiriyoruz
-    combined_content = "\n".join([res["content"] for res in tavily_results])
-    web_result_doc = Document(page_content=combined_content)
-
-    # Mevcut döküman listesine ekle
-    if documents is not None:
-        documents.append(web_result_doc)
+    # Tavily hata durumunda liste yerine metin dönebilir; ikisini de karşıla
+    if isinstance(results, list):
+        contents = [r["content"] for r in results if isinstance(r, dict) and r.get("content")]
     else:
-        documents = [web_result_doc]
+        contents = [str(results)] if results else []
 
-    print(f"---WEB ARAMASI TAMAMLANDI: {len(tavily_results)} sonuç eklendi.---")
+    if contents:
+        documents.append(Document(page_content="\n".join(contents), metadata={"source": "web_search"}))
 
+    print(f"---WEB ARAMASI TAMAMLANDI: {len(contents)} sonuç eklendi.---")
     return {"documents": documents, "question": question}

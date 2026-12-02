@@ -1,70 +1,61 @@
-import os
-from dotenv import load_dotenv
-from langchain_text_splitters import RecursiveCharacterTextSplitter
+"""
+Vektör veritabanını (.chroma) data/ klasöründeki temizlenmiş .txt dosyalarından oluşturur.
+
+Kullanım:
+    python ingestion.py
+
+Her çalıştırmada mevcut koleksiyon silinip baştan oluşturulur; böylece aynı
+dökümanlar tekrar tekrar eklenmez. OpenAI embedding API'si kullanıldığı için
+OPENAI_API_KEY gerekir (küçük de olsa ücretlidir).
+"""
 from langchain_chroma import Chroma
-from langchain_community.document_loaders import TextLoader, DirectoryLoader
-from langchain_openai import OpenAIEmbeddings
+from langchain_community.document_loaders import DirectoryLoader, TextLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-load_dotenv()
-
-# --- GLOBAL TANIMLAMALAR ---
-embeddings = OpenAIEmbeddings()
-persist_directory = "./.chroma"
-collection_name = "rag-chroma"
+import config
+from vectorstore import get_vector_store
 
 
-def get_retriever():
-    # Burada global değişkenleri kullanarak vector_store oluşturuyoruz
-    vs = Chroma(
-        collection_name=collection_name,
-        persist_directory=persist_directory,
-        embedding_function=embeddings,
-    )
-    return vs.as_retriever(search_kwargs={"k": 6})
+def build_vector_store() -> int:
+    config.require_env("OPENAI_API_KEY")
 
-
-# --- ANA İŞLEMCİ BLOĞU ---
-if __name__ == "__main__":
-    data_path = "data"
-
-    if not os.path.exists(data_path):
-        os.makedirs(data_path)
-        print(f"--- '{data_path}' klasörü oluşturuldu. ---")
+    if not config.DATA_DIR.exists():
+        raise SystemExit(f"HATA: '{config.DATA_DIR}' klasörü bulunamadı.")
 
     print("--- Temizlenmiş metin dosyaları yükleniyor... ---")
     loader = DirectoryLoader(
-        data_path,
-        glob="./*.txt",
+        str(config.DATA_DIR),
+        glob="*.txt",
         loader_cls=TextLoader,
-        loader_kwargs={'encoding': 'utf-8'}
+        loader_kwargs={"encoding": "utf-8"},
     )
+    docs = loader.load()
+    if not docs:
+        raise SystemExit(f"HATA: '{config.DATA_DIR}' klasöründe .txt dosyası yok.")
+    print(f"--- {len(docs)} dosya yüklendi. ---")
 
-    docs_list = loader.load()
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=config.CHUNK_SIZE,
+        chunk_overlap=config.CHUNK_OVERLAP,
+        separators=["\n\n", "\n", ". ", " "],
+        add_start_index=True,
+    )
+    splits = splitter.split_documents(docs)
+    print(f"--- Veriler {len(splits)} parçaya bölündü. ---")
 
-    if not docs_list:
-        print("--- HATA: 'data' klasöründe .txt dosyası bulunamadı! ---")
-    else:
-        print(f"--- Toplam {len(docs_list)} dosya başarıyla yüklendi. ---")
+    # Eski koleksiyonu temizle (yoksa her çalıştırmada aynı parçalar çoğalır)
+    get_vector_store().delete_collection()
 
-        text_splitter = RecursiveCharacterTextSplitter(
-            chunk_size=700,
-            chunk_overlap=100,
-            separators=["\n\n", "\n", ". ", " "],
-            add_start_index=True
-        )
-
-        splits = text_splitter.split_documents(docs_list)
-        print(f"--- Veriler {len(splits)} anlamlı parçaya bölündü. ---")
+    print("--- Vektör veritabanı oluşturuluyor... ---")
+    Chroma.from_documents(
+        documents=splits,
+        collection_name=config.COLLECTION_NAME,
+        embedding=config.get_embeddings(),
+        persist_directory=str(config.CHROMA_DIR),
+    )
+    print(f"--- BAŞARILI: Veritabanı '{config.CHROMA_DIR}' klasörüne kaydedildi. ---")
+    return len(splits)
 
 
-        print("--- Vektör veritabanı oluşturuluyor... ---")
-        new_vector_store = Chroma.from_documents(
-            documents=splits,
-            collection_name=collection_name,
-            embedding=embeddings,
-            persist_directory=persist_directory
-        )
-        print(f"--- BAŞARILI: Veritabanı '{persist_directory}' klasörüne kaydedildi. ---")
-
-# Diğer dosyalar için retriever nesnesi
-retriever = get_retriever()
+if __name__ == "__main__":
+    build_vector_store()

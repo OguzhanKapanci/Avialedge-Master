@@ -1,141 +1,78 @@
-﻿using Avialedge_Project.Data;
+﻿using System.Security.Claims;
 using Avialedge_Project.Models;
+using Avialedge_Project.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using System.Text;
-using System.Text.Json;
-using Microsoft.AspNetCore.Http; // Session için gerekli
 
-public class ChatbotController : Controller
+namespace Avialedge_Project.Controllers
 {
-    private readonly IHttpClientFactory _httpClientFactory;
-    private readonly AppDbContext _context;
-
-    public ChatbotController(IHttpClientFactory httpClientFactory, AppDbContext context)
+    [Authorize] // Giriş yapmamış kullanıcılar otomatik olarak Login sayfasına yönlendirilir
+    public class ChatbotController : Controller
     {
-        _httpClientFactory = httpClientFactory;
-        _context = context;
-    }
+        internal const int MaxQuestionLength = 2000;
 
-    // YARDIMCI METOT: Session'daki UserId'yi güvenli bir şekilde alalım
-    private int? GetCurrentUserId() => HttpContext.Session.GetInt32("UserId");
+        private readonly ISkyGuideClient _skyGuide;
+        private readonly IChatService _chats;
 
-    public async Task<IActionResult> Index(int? id)
-    {
-        // 1. GÜVENLİK: Giriş yapılmadıysa Login'e gönder
-        var userId = GetCurrentUserId();
-        if (userId == null) return RedirectToAction("Login", "Account");
-
-        // 2. Sadece bu kullanıcıya ait sidebar listesini getir
-        var sidebarList = await _context.Sidebars
-            .Where(s => s.UserId == userId.Value)
-            .OrderByDescending(s => s.CreatedAt)
-            .ToListAsync();
-
-        // 3. Seçili chat geçmişini getir (Güvenlik için UserId kontrolü de ekledik)
-        var chatHistory = id.HasValue
-            ? await _context.ChatMessages
-                .Where(m => m.SidebarId == id.Value && m.UserId == userId.Value)
-                .OrderBy(m => m.Timestamp)
-                .ToListAsync()
-            : new List<ChatMessage>();
-
-        var model = new ChatbotViewModel
+        public ChatbotController(ISkyGuideClient skyGuide, IChatService chats)
         {
-            SelectedChatId = id,
-            SidebarHistory = sidebarList,
-            ChatHistory = chatHistory
-        };
+            _skyGuide = skyGuide;
+            _chats = chats;
+        }
 
-        return View(model);
-    }
+        // [Authorize] sayesinde burada kullanıcı claim'i her zaman vardır
+        private int CurrentUserId => int.Parse(User.FindFirstValue(ClaimTypes.NameIdentifier)!);
 
-    [HttpPost]
-    public async Task<IActionResult> Ask(string question, int? sidebarId)
-    {
-        // 1. GÜVENLİK: Session kontrolü
-        var userId = GetCurrentUserId();
-        if (userId == null) return Unauthorized();
-
-        if (sidebarId == 0) sidebarId = null;
-
-        // 2. Sidebar Yoksa Bu Kullanıcı İçin Oluştur
-        if (!sidebarId.HasValue)
+        public async Task<IActionResult> Index(int? id)
         {
-            var newSidebar = new Sidebar
+            var model = new ChatbotViewModel
             {
-                Title = question.Length > 30 ? question.Substring(0, 27) + "..." : question,
-                UserId = userId.Value, // ARTIK DİNAMİK
-                CreatedAt = DateTime.Now
+                SelectedChatId = id,
+                SidebarHistory = await _chats.GetSidebarsAsync(CurrentUserId),
+                ChatHistory = id.HasValue
+                    ? await _chats.GetMessagesAsync(CurrentUserId, id.Value)
+                    : new List<ChatMessage>()
             };
-            _context.Sidebars.Add(newSidebar);
-            await _context.SaveChangesAsync();
-            sidebarId = newSidebar.Id;
+
+            return View(model);
         }
 
-        // --- API İSTEK BÖLÜMÜ (Aynı kalabilir) ---
-        var apiUrl = "http://127.0.0.1:8000/ask";
-        var client = _httpClientFactory.CreateClient();
-        client.Timeout = TimeSpan.FromMinutes(3);
-
-        var requestData = new { question = question };
-        var content = new StringContent(JsonSerializer.Serialize(requestData), Encoding.UTF8, "application/json");
-
-        string finalAnswer = "Üzgünüm, cevap alınamadı.";
-
-        try
+        [HttpPost]
+        public async Task<IActionResult> Ask(string? question, int? sidebarId)
         {
-            var response = await client.PostAsync(apiUrl, content);
-            if (response.IsSuccessStatusCode)
+            if (sidebarId == 0) sidebarId = null;
+
+            // Boş veya aşırı uzun soruları reddet
+            question = question?.Trim() ?? string.Empty;
+            if (question.Length == 0 || question.Length > MaxQuestionLength)
+                return RedirectToAction(nameof(Index), new { id = sidebarId });
+
+            // Başka bir kullanıcının sohbetine mesaj yazılmasını engelle
+            if (sidebarId.HasValue && !await _chats.UserOwnsSidebarAsync(CurrentUserId, sidebarId.Value))
+                return Forbid();
+
+            // Önce AI'dan cevap al. Başarısızsa hiçbir şey kaydetme,
+            // hatayı göster ve soruyu kutuda geri ver ki kullanıcı tekrar deneyebilsin.
+            var result = await _skyGuide.AskAsync(question, HttpContext.RequestAborted);
+            if (!result.Success)
             {
-                var jsonString = await response.Content.ReadAsStringAsync();
-                var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-                var apiResponse = JsonSerializer.Deserialize<SkyGuideResponse>(jsonString, options);
-                finalAnswer = apiResponse?.Answer ?? "API boş cevap döndü.";
+                TempData["ChatError"] = result.ErrorMessage;
+                TempData["LastQuestion"] = question;
+                return RedirectToAction(nameof(Index), new { id = sidebarId });
             }
+
+            var savedSidebarId = await _chats.AddExchangeAsync(CurrentUserId, sidebarId, question, result.Answer!);
+            return RedirectToAction(nameof(Index), new { id = savedSidebarId });
         }
-        catch (Exception) { finalAnswer = "AI Motoruna ulaşılamıyor."; }
 
-        // 3. Mesajı Veritabanına Gerçek UserId ile Yaz
-        var newMessage = new ChatMessage
+        [HttpPost]
+        [Route("Chatbot/DeleteChat/{id:int}")]
+        public async Task<IActionResult> DeleteChat(int id)
         {
-            Question = question,
-            Answer = finalAnswer,
-            SidebarId = sidebarId.Value,
-            UserId = userId.Value, // ARTIK DİNAMİK
-            Timestamp = DateTime.Now
-        };
-
-        _context.ChatMessages.Add(newMessage);
-        await _context.SaveChangesAsync();
-
-        return RedirectToAction("Index", new { id = sidebarId });
-    }
-
-    [HttpPost]
-    [Route("Chatbot/DeleteChat/{id}")]
-    public async Task<IActionResult> DeleteChat(int id)
-    {
-        var userId = GetCurrentUserId();
-        if (userId == null) return Json(new { success = false });
-
-        try
-        {
-            // Sadece bu kullanıcıya ait mi kontrolü
-            var sidebar = await _context.Sidebars.FirstOrDefaultAsync(s => s.Id == id && s.UserId == userId.Value);
-            if (sidebar != null)
-            {
-                var messages = await _context.ChatMessages.Where(m => m.SidebarId == id).ToListAsync();
-                _context.ChatMessages.RemoveRange(messages);
-                _context.Sidebars.Remove(sidebar);
-                await _context.SaveChangesAsync();
-                return Json(new { success = true });
-            }
-            return Json(new { success = false, message = "Yetkisiz işlem." });
-        }
-        catch (Exception ex)
-        {
-            return Json(new { success = false, message = ex.Message });
+            var deleted = await _chats.DeleteSidebarAsync(CurrentUserId, id);
+            return deleted
+                ? Json(new { success = true })
+                : Json(new { success = false, message = "Sohbet bulunamadı veya yetkiniz yok." });
         }
     }
 }

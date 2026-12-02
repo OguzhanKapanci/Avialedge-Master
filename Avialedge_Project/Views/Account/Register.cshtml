@@ -1,4 +1,4 @@
-﻿@model Avialedge_Project.Models.User
+﻿@model Avialedge_Project.Models.RegisterViewModel
 @{
     Layout = null;
 }
@@ -6,6 +6,7 @@
 <html lang="tr">
 <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Avialedge - Kayıt Ol</title>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <style>
@@ -31,7 +32,7 @@
             background: #10a37f;
             border: none;
         }
-            /* ChatGPT yeşili tonlarında bir dokunuş */
+
             .btn-success:hover {
                 background: #0e8c6d;
             }
@@ -40,18 +41,26 @@
 <body>
     <div class="register-card">
         <h3 class="text-center mb-4">Yeni Hesap Oluştur</h3>
-        <form asp-action="Register" method="post">
+        <form asp-action="Register" method="post" novalidate>
             <div class="mb-3">
-                <label class="form-label">Ad Soyad</label>
-                <input asp-for="Name" type="text" class="form-control" placeholder="Adınız Soyadınız" required />
+                <label asp-for="Name" class="form-label"></label>
+                <input asp-for="Name" class="form-control" placeholder="Adınız Soyadınız" autocomplete="name" />
+                <span asp-validation-for="Name" class="text-danger small"></span>
             </div>
             <div class="mb-3">
-                <label class="form-label">E-posta</label>
-                <input asp-for="Email" type="email" class="form-control" placeholder="ornek@mail.com" required />
+                <label asp-for="Email" class="form-label"></label>
+                <input asp-for="Email" class="form-control" placeholder="ornek@mail.com" autocomplete="email" />
+                <span asp-validation-for="Email" class="text-danger small"></span>
             </div>
             <div class="mb-3">
-                <label class="form-label">Şifre</label>
-                <input asp-for="Password" type="password" class="form-control" placeholder="••••••" required />
+                <label asp-for="Password" class="form-label"></label>
+                <input asp-for="Password" class="form-control" placeholder="En az 8 karakter" autocomplete="new-password" />
+                <span asp-validation-for="Password" class="text-danger small"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="ConfirmPassword" class="form-label"></label>
+                <input asp-for="ConfirmPassword" class="form-control" placeholder="••••••" autocomplete="new-password" />
+                <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
             </div>
 
             @if (ViewBag.Error != null)
@@ -67,5 +76,8 @@
             <small class="text-muted">Zaten hesabın var mı? <a asp-action="Login" class="text-decoration-none">Giriş Yap</a></small>
         </div>
     </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <partial name="_ValidationScriptsPartial" />
 </body>
 </html>
