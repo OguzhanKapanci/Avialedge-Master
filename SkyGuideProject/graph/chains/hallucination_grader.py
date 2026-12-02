@@ -1,12 +1,9 @@
-from langchain_openai import ChatOpenAI
+from config import get_llm
 from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field
-from dotenv import load_dotenv
 
-load_dotenv()
 
-# Modeli gpt-4o yaparak muhakeme gücünü artırdık
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+llm = get_llm()
 
 class GradeHallucinations(BaseModel):
     """Üretilen cevabın gerçeklere dayanıp dayanmadığını ölçen ikili puanlama."""

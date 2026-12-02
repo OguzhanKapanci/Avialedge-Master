@@ -1,27 +1,33 @@
-import os
-from typing import List, Optional
+"""
+SkyGuide AI REST API (FastAPI).
+
+Çalıştırma (SkyGuideProject klasöründe):
+    uvicorn main:app --host 127.0.0.1 --port 8000
+    # veya: python main.py
+"""
+import logging
+from typing import List
+
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
-from dotenv import load_dotenv
+from pydantic import BaseModel, Field
 
-# 1. Çevresel değişkenleri yükle
-load_dotenv()
+import config
 
-# 2. API Key kontrolü
-if not os.getenv("OPENAI_API_KEY"):
-    raise RuntimeError("❌ HATA: OPENAI_API_KEY bulunamadı!")
+# Anahtarlar eksikse servis hiç açılmasın (graf import edilirken istemciler oluşturulur)
+config.require_env("OPENAI_API_KEY", "TAVILY_API_KEY")
 
-# 3. Grafı Import et
-from graph.graph import app as skyguide_app
+from graph.graph import app as skyguide_app  # noqa: E402
 
-# FastAPI Uygulamasını Başlat
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+logger = logging.getLogger("skyguide.api")
+
 app = FastAPI(title="SkyGuide AI API", description="Havacılık Teknik Asistanı REST API")
 
 
-# --- MODEL TANIMLARI (Request/Response Şemaları) ---
+# --- Şemalar ---
 
 class QuestionRequest(BaseModel):
-    question: str
+    question: str = Field(..., min_length=1, max_length=2000)
 
 
 class ChatResponse(BaseModel):
@@ -31,50 +37,57 @@ class ChatResponse(BaseModel):
     visited_nodes: List[str]
 
 
-# --- ENDPOINTLER ---
+# --- Endpointler ---
 
 @app.get("/")
-async def root():
+def root():
     return {"status": "SkyGuide API Aktif", "message": "Lütfen /ask endpoint'ini kullanın."}
 
 
+@app.get("/health")
+def health():
+    return {"status": "ok", "model": config.LLM_MODEL, "vector_store": config.CHROMA_DIR.exists()}
+
+
+# Not: Bilerek `async def` DEĞİL. Graf senkron çalışır; düz `def` olduğunda FastAPI
+# isteği ayrı bir thread'de çalıştırır ve aynı anda birden fazla soru işlenebilir.
 @app.post("/ask", response_model=ChatResponse)
-async def ask_question(request: QuestionRequest):
+def ask_question(request: QuestionRequest):
     inputs = {"question": request.question, "loop_step": 0}
-    config = {"recursion_limit": 10}
+    run_config = {"recursion_limit": config.RECURSION_LIMIT}
 
     final_generation = ""
     final_step = 0
-    visited = []
+    visited: List[str] = []
 
     try:
-        # app.stream() LangGraph akışını asenkron bir şekilde yönetir
-        for output in skyguide_app.stream(inputs, config=config):
-            for key, value in output.items():
-                visited.append(key.upper())  # Hangi düğümlerden geçtiğimizi kaydedelim
-
-                # State güncellemelerini takip et
+        for output in skyguide_app.stream(inputs, config=run_config):
+            for node_name, value in output.items():
+                visited.append(node_name.upper())  # Hangi düğümlerden geçildiğini kaydet
                 if "generation" in value:
                     final_generation = value["generation"]
                 if "loop_step" in value:
                     final_step = value["loop_step"]
-
-        if not final_generation:
-            raise HTTPException(status_code=500, detail="Cevap oluşturulamadı.")
-
-        return ChatResponse(
-            question=request.question,
-            answer=final_generation,
-            loop_step=final_step,
-            visited_nodes=visited
-        )
-
     except Exception as e:
-        detail_msg = "Maksimum işlem sınırı (recursion) aşıldı!" if "recursion" in str(e).lower() else str(e)
-        raise HTTPException(status_code=500, detail=detail_msg)
+        # İç hata ayrıntıları sadece loga yazılır, istemciye gönderilmez
+        logger.exception("Graf çalışırken hata oluştu (düğümler: %s)", " > ".join(visited))
+        if "recursion" in str(e).lower():
+            raise HTTPException(status_code=500, detail="Maksimum işlem sınırı aşıldı.")
+        raise HTTPException(status_code=500, detail="Cevap üretilirken bir hata oluştu.")
+
+    if not final_generation:
+        logger.warning("Graf cevap üretmeden bitti (düğümler: %s)", " > ".join(visited))
+        raise HTTPException(status_code=500, detail="Cevap oluşturulamadı.")
+
+    logger.info("Cevap üretildi: %d adım, düğümler: %s", final_step, " > ".join(visited))
+    return ChatResponse(
+        question=request.question,
+        answer=final_generation,
+        loop_step=final_step,
+        visited_nodes=visited,
+    )
 
 
-# Projeyi başlatmak için terminalden: uvicorn main:app --reload
 if __name__ == "__main__":
     import uvicorn
 

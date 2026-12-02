@@ -1,10 +1,13 @@
-﻿@{
-    Layout = null; // Login sayfası ana layout'tan bağımsız olabilir
+﻿@model Avialedge_Project.Models.LoginViewModel
+@{
+    Layout = null; // Login sayfası ana layout'tan bağımsız
 }
-
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avialedge - Giriş Yap</title>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <style>
         body {
@@ -32,14 +35,23 @@
 <body>
     <div class="login-card">
         <h2 class="text-center mb-4">Avialedge Login</h2>
-        <form asp-action="Login" method="post">
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success py-2">@TempData["Success"]</div>
+        }
+
+        <form asp-action="Login" method="post" novalidate>
+            <input type="hidden" asp-for="ReturnUrl" />
             <div class="mb-3">
-                <label>E-posta</label>
-                <input type="email" name="email" class="form-control" placeholder="admin@avialedge.com" required />
+                <label asp-for="Email" class="form-label"></label>
+                <input asp-for="Email" class="form-control" placeholder="ornek@mail.com" autocomplete="email" />
+                <span asp-validation-for="Email" class="text-danger small"></span>
             </div>
             <div class="mb-3">
-                <label>Şifre</label>
-                <input type="password" name="password" class="form-control" placeholder="••••••" required />
+                <label asp-for="Password" class="form-label"></label>
+                <input asp-for="Password" class="form-control" placeholder="••••••" autocomplete="current-password" />
+                <span asp-validation-for="Password" class="text-danger small"></span>
             </div>
             @if (ViewBag.Error != null)
             {
@@ -51,5 +63,8 @@
             <small>Hesabın yok mu? <a asp-action="Register">Kayıt Ol</a></small>
         </div>
     </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <partial name="_ValidationScriptsPartial" />
 </body>
 </html>

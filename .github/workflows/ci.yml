@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  web:
+    name: Web (.NET)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - run: dotnet restore Avialedge.sln
+      - run: dotnet build Avialedge.sln --no-restore -c Release -warnaserror
+      - run: dotnet test Avialedge.sln --no-build -c Release --verbosity normal
+
+  ai-engine:
+    name: AI Engine (Python)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: SkyGuideProject
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: SkyGuideProject/requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      # Testler dış servislere istek atmaz; gerçek API anahtarı gerekmez
+      - run: python -m pytest -q

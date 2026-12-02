@@ -1,14 +1,14 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Avialedge_Project</title>
+    <title>@(ViewData["Title"] is string pageTitle ? $"{pageTitle} - Avialedge" : "Avialedge")</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/Avialedge_Project.styles.css" asp-append-version="true" />
+    @await RenderSectionAsync("Styles", required: false)
 </head>
 <body style="margin: 0; padding: 0; overflow: hidden;">
     <canvas id="sky-canvas" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;"></canvas>
@@ -20,7 +20,7 @@
                     <i class="fas fa-paper-plane me-2"></i> AVIALEDGE
                 </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-label="Menüyü aç/kapat">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -32,7 +32,7 @@
                             </a>
                         </li>
 
-                        @if (Context.Session.GetInt32("UserId") != null)
+                        @if (User.Identity?.IsAuthenticated == true)
                         {
                             <li class="nav-item">
                                 <a class="nav-link fw-bold text-white bg-primary bg-opacity-50 rounded-pill px-3 ms-md-2" asp-controller="Chatbot" asp-action="Index">
@@ -43,17 +43,27 @@
                             <li class="nav-item dropdown ms-md-3">
                                 <a class="nav-link dropdown-toggle d-flex align-items-center text-white" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                     <div class="avatar-circle me-2 bg-white text-primary d-flex align-items-center justify-content-center" style="width:30px; height:30px; border-radius:50%;">
-                                        <i class="fas fa-user-pilot"></i>
+                                        <i class="fas fa-user"></i>
                                     </div>
-                                    <span class="fw-bold">@Context.Session.GetString("UserName")</span>
+                                    <span class="fw-bold">@User.Identity?.Name</span>
                                 </a>
                                 <ul class="dropdown-menu dropdown-menu-end shadow border-0 animate__animated animate__fadeIn" aria-labelledby="userDropdown" style="z-index: 3000; position: absolute;">
                                     <li>
-                                        <a class="dropdown-item py-2" asp-controller="Account" asp-action="Logout">
-                                            <i class="fas fa-sign-out-alt me-2 text-danger"></i> Çıkış Yap
-                                        </a>
+                                        <form asp-controller="Account" asp-action="Logout" method="post" class="m-0">
+                                            <button type="submit" class="dropdown-item py-2">
+                                                <i class="fas fa-sign-out-alt me-2 text-danger"></i> Çıkış Yap
+                                            </button>
+                                        </form>
                                     </li>
                                 </ul>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item ms-md-2">
+                                <a class="nav-link text-white" asp-controller="Account" asp-action="Login">
+                                    <i class="fas fa-sign-in-alt me-1"></i> Giriş Yap
+                                </a>
                             </li>
                         }
                     </ul>
@@ -66,92 +76,9 @@
         @RenderBody()
     </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
-
-    <script>
-        const canvas = document.getElementById('sky-canvas');
-        const ctx = canvas.getContext('2d');
-
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-
-        const planeImages = [];
-        const imageSources = ['/img/plane_bacground_01.png', '/img/plane_bacground_02.png'];
-
-        imageSources.forEach(src => {
-            const img = new Image();
-            img.src = src;
-            planeImages.push(img);
-        });
-
-        let planes = [];
-
-        class Plane {
-            constructor() {
-                this.reset();
-            }
-
-            reset() {
-                this.img = planeImages[Math.floor(Math.random() * planeImages.length)];
-                this.size = Math.random() * 110 + 140;
-                this.direction = Math.random() > 0.5 ? 1 : -1;
-                this.x = (this.direction === 1) ? -this.size - 100 : canvas.width + 100;
-                this.y = Math.random() * (canvas.height * 0.8) + (canvas.height * 0.1);
-                this.speed = Math.random() * 1.2 + 0.6;
-                this.opacity = Math.random() * 0.4 + 0.7;
-            }
-
-            update() {
-                this.x += this.speed * this.direction;
-                if (this.direction === 1 && this.x > canvas.width + 200) this.reset();
-                if (this.direction === -1 && this.x < -this.size - 200) this.reset();
-            }
-
-            draw() {
-                if (!this.img.complete) return;
-                ctx.save();
-                ctx.globalAlpha = this.opacity;
-
-                if (this.direction === 1) {
-                    ctx.translate(this.x + this.size, this.y);
-                    ctx.scale(-1, 1);
-                    ctx.drawImage(this.img, 0, 0, this.size, this.size * 0.6);
-                } else {
-                    ctx.drawImage(this.img, this.x, this.y, this.size, this.size * 0.6);
-                }
-                ctx.restore();
-            }
-        }
-
-        function init() {
-            planes = [];
-            for (let i = 0; i < 4; i++) {
-                setTimeout(() => { planes.push(new Plane()); }, i * 4000);
-            }
-        }
-
-        function animate() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            planes.forEach(plane => {
-                plane.update();
-                plane.draw();
-            });
-            requestAnimationFrame(animate);
-        }
-
-        window.addEventListener('resize', () => {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        });
-
-        window.addEventListener('load', () => {
-            init();
-            animate();
-        });
-    </script>
 
     @await RenderSectionAsync("Scripts", required: false)
 </body>
