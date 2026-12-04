@@ -1,0 +1,68 @@
+@{
+    // Ana sayfanın kendi düzeni: Bootstrap ve arka plan animasyonu yok, sayfa normal kaydırılır.
+    // Diğer sayfalar (_Layout) olduğu gibi kalır.
+    // Ana eylem (nav, giriş bölümü ve kapanışta aynı kelimelerle): görünüm hesaplar, düzen okur
+    var isSignedIn = User.Identity?.IsAuthenticated == true;
+    var mainLabel = ViewData["MainLabel"] as string ?? "Ücretsiz hesap aç";
+    var mainHref = ViewData["MainHref"] as string ?? Url.Action("Register", "Account");
+}
+<!DOCTYPE html>
+<html lang="tr" data-type="software">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Avialedge: pilot adayları için yapay zekâ asistanı</title>
+    <meta name="description" content="SkyGuide AI, kadet mülakatı, SkyTest, psikometrik test ve ATPL sorularını altı kaynak belgeye dayanarak Türkçe yanıtlar." />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
+    <meta name="theme-color" content="#ceaeeb" />
+    <meta property="og:title" content="Avialedge: pilot adayları için yapay zekâ asistanı" />
+    <meta property="og:description" content="Kadet mülakatı, SkyTest ve ATPL sorularına kaynak belgelere dayanan Türkçe cevaplar." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="~/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="nav">
+        <div class="wrap nav__row">
+            <a class="skip-link" href="#top">İçeriğe geç</a>
+            <a class="logo" href="#top" aria-label="Avialedge, sayfanın başı">
+                <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 18 C 7 6, 17 6, 21 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <circle cx="21" cy="18" r="2.2" fill="var(--accent)" />
+                </svg>
+                Avialedge
+            </a>
+            <nav class="nav__links" aria-label="Sayfa bölümleri">
+                <a class="link" href="#kaynaklar">Kaynaklar</a>
+                <a class="link" href="#nasil">Nasıl çalışır</a>
+            </nav>
+            <div class="nav__actions">
+                @if (isSignedIn)
+                {
+                    <form asp-controller="Account" asp-action="Logout" method="post" class="nav__logout">
+                        <button type="submit" class="link link--button">Çıkış yap</button>
+                    </form>
+                }
+                else
+                {
+                    <a class="link nav__signin" asp-controller="Account" asp-action="Login">Giriş yap</a>
+                }
+                <a class="btn btn--primary" href="@mainHref">@mainLabel</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        @RenderBody()
+    </main>
+
+    @await RenderSectionAsync("Footer", required: false)
+
+    <script src="~/js/home.js" asp-append-version="true"></script>
+</body>
+</html>

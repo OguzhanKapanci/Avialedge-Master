@@ -1,47 +1,199 @@
-﻿@model HomeViewModel
-@{
-    ViewData["Title"] = "Ana Sayfa";
+﻿@{
+    Layout = "_LayoutHome";
+
+    // Ana eylem: nav, giriş bölümü ve kapanışta aynı kelimelerle
+    var isSignedIn = User.Identity?.IsAuthenticated == true;
+    var mainLabel = isSignedIn ? "Soru sormaya başla" : "Ücretsiz hesap aç";
+    var mainHref = isSignedIn ? Url.Action("Index", "Chatbot") : Url.Action("Register", "Account");
+    ViewData["MainLabel"] = mainLabel;
+    ViewData["MainHref"] = mainHref;
 }
 
-<div class="container mt-5">
-    <div class="glass-panel text-center p-5 mb-5">
-        <h1 class="display-4 hero-title">
-            <i class="fas fa-plane-departure"></i> @Model.HeroTitle
-        </h1>
-        <p class="lead mt-3 hero-description">
-            @Model.HeroDescription
-        </p>
-        <hr class="my-4 divider">
-        <p class="hero-sub-description">
-            @Model.HeroSubDescription
-        </p>
+@*
+  Tasarım (taste-skill kurallarıyla): tür software · palet SkyGuide sohbet sayfasıyla aynı
+  (lavanta bar, koyu mor buton, indigo vurgu, lacivert zemin, Kapadokya fotoğrafı; kullanıcı isteği) ·
+  yazı Hanken Grotesk · giriş düzeni split · butonlar tonal · işaret arc · ritim: koyu ve açık bölümler dönüşümlü.
+*@
 
-        <div class="mt-4">
-            @if (User.Identity?.IsAuthenticated == true)
-            {
-                <a asp-controller="Chatbot" asp-action="Index" class="btn btn-main btn-lg px-5">
-                    <i class="fas fa-robot"></i> SkyGuide AI'ı Başlat
-                </a>
-            }
-            else
-            {
-                <a asp-controller="Account" asp-action="Login" class="btn btn-main btn-lg px-5">
-                    <i class="fas fa-sign-in-alt"></i> Hemen Giriş Yap ve Başla
-                </a>
-            }
+<!-- 1. Giriş: ne olduğu, kimin için, sağda ürünün kendi ekranı -->
+<section class="hero" aria-labelledby="hero-h" data-enter>
+    <div class="wrap grid">
+        <div class="hero__text span-5">
+            <h1 id="hero-h">Pilot adayları için yapay zekâ asistanı</h1>
+            <p class="hero__lead">
+                SkyGuide AI; kadet mülakatı, SkyTest, psikometrik test ve ATPL konularındaki sorularını
+                altı kaynak belgeye dayanarak Türkçe yanıtlar. Belgelerde yoksa internette arar.
+            </p>
+            <div class="btn-row">
+                <a class="btn btn--primary" href="@mainHref">@mainLabel</a>
+                <a class="btn btn--secondary" href="#kaynaklar">Kaynakları gör</a>
+            </div>
         </div>
-    </div>
 
-    <div class="row mt-5 text-center">
-        @foreach (var feature in Model.Features)
-        {
-            <div class="col-md-4 mb-4">
-                <div class="glass-panel h-100 p-4 animate__animated animate__fadeInUp" style="animation-delay: @feature.Delay;">
-                    <i class="fas @feature.Icon fa-3x mb-3 feature-icon"></i>
-                    <h5 class="fw-bold card-title">@feature.Title</h5>
-                    <p class="small card-text">@feature.Description</p>
+        <div class="hero__media span-6 start-7">
+            <div class="app" role="img" aria-label="SkyGuide AI sohbet ekranı: SkyTest hakkında bir soru ve belgeye dayanan cevabı">
+                <div class="app__bar">
+                    <span class="app__title">SkyGuide AI</span>
+                    <span class="app__meta">Yeni sohbet</span>
+                </div>
+                <div class="app__body">
+                    <div class="msg msg--user">SkyTest nedir, nerede yapılıyor?</div>
+                    <div class="msg msg--ai">
+                        <span class="msg__who">SkyGuide AI</span>
+                        <p>
+                            SkyTest; Pegasus MPL programı ve TRT pilot seçim süreçlerinin parçası olan
+                            psikomotor sınavdır.
+                        </p>
+                        <ul>
+                            <li>Dikkat, algı ve hafızayı ölçer.</li>
+                            <li>Psikomotor yetenek ve farkındalığı ölçer.</li>
+                            <li>AYJET Uçuş Okulu Genel Müdürlüğü'nde yapılır.</li>
+                        </ul>
+                        <span class="msg__source"><span class="dot"></span>Kaynak: SkyTest Sınav Kılavuzu, AYJET</span>
+                    </div>
+                    <div class="msg msg--user">Modüller nasıl ilerliyor?</div>
+                    <div class="msg msg--ai">
+                        <span class="msg__who">SkyGuide AI</span>
+                        <p>
+                            Her modülden önce o modülün pratik kısmı açılır, ardından Level 1 ve Level 2 olmak üzere
+                            iki aşamalı test yapılır. Kâğıt ve kalem yalnızca Maths ve Technical Comprehension modüllerinde verilir.
+                        </p>
+                    </div>
+                </div>
+                <div class="app__input">
+                    <span>Havacılık hakkında bir soru sorun…</span>
+                    <span class="app__send" aria-hidden="true">
+                        <svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                    </span>
                 </div>
             </div>
-        }
+        </div>
     </div>
-</div>
+</section>
+
+<!-- 2. Kaynaklar: cevapların dayandığı altı belge -->
+<section class="section section--light" id="kaynaklar" aria-labelledby="kaynaklar-h">
+    <div class="wrap">
+        <h2 id="kaynaklar-h">Altı belgeden cevap verir. <span class="muted">Hepsi pilot adaylarının hazırlandığı belgeler.</span></h2>
+        <div class="grid sources">
+            <ul class="rows span-6">
+                <li><span class="rows__name">Kadet süreçleri</span><span class="rows__desc">THY'nin yetiştirilmek üzere pilot programı ve aşamaları</span></li>
+                <li><span class="rows__name">Kurul tecrübeleri</span><span class="rows__desc">Kurul mülakatında sorulan sorular ve aday deneyimleri</span></li>
+                <li><span class="rows__name">Mülakat teknikleri el kitabı</span><span class="rows__desc">Mülakatta adayların nasıl değerlendirildiği</span></li>
+                <li><span class="rows__name">Psikometrik test bilgilendirmesi</span><span class="rows__desc">Dikkat, bellek, uzamsal algı ve koordinasyon testleri</span></li>
+                <li><span class="rows__name">SkyTest sınav kılavuzu</span><span class="rows__desc">Pegasus MPL ve TRT seçimindeki psikomotor sınav</span></li>
+                <li><span class="rows__name">ATPL teknik notları</span><span class="rows__desc">Air Law, Human Performance ve IFR Communications</span></li>
+            </ul>
+
+            <figure class="doc span-6 start-7" aria-label="SkyTest sınav kılavuzundan, cevabın dayandığı bölüm">
+                <div class="doc__head">
+                    <span class="doc__name">SkyTest sınav kılavuzu</span>
+                    <span class="doc__tag">Cevabın kaynağı</span>
+                </div>
+                <p class="doc__text">Student Pilot Evaluation, SkyTest.</p>
+                <p class="doc__text doc__text--used">
+                    Pegasus Hava Yolları bünyesinde gerçekleştirilen MPL Programı Pilot Adayı ya da TRT Pilotları seçim
+                    süreçlerinin bir parçası olan SkyTest Psikomotor sınavları AYJET Uçuş Okulu Genel Müdürlüğünde yapılmaktadır.
+                </p>
+                <p class="doc__text doc__text--used">
+                    SkyTest, pilot adayı değerlendirme ve mesleğe yatkınlık ile ilgili, dikkat, algı, psikomotor yetenekler,
+                    farkındalık, hafıza gibi farklı becerileri ölçmeye yarayan bir sınavdır.
+                </p>
+                <p class="doc__text">
+                    AYJET Uçuş Okulu'nda uygulanacak sınavla ilgili öğrencilerin hazırlık yapabilmesi adına bu
+                    bilgilendirme metni hazırlanmıştır.
+                </p>
+            </figure>
+        </div>
+    </div>
+</section>
+
+<!-- 3. Nasıl çalışır: SkyGuideProject/graph/graph.py içindeki gerçek akış -->
+<section class="section" id="nasil" aria-labelledby="nasil-h">
+    <div class="wrap">
+        <h2 id="nasil-h">Her cevabı göndermeden önce denetler. <span class="muted">Uydurma bilgi bulursa en fazla üç kez yeniden yazar.</span></h2>
+
+        <div class="flow" data-flow>
+            <button type="button" class="flow__pause" data-flow-pause aria-pressed="false">Animasyonu durdur</button>
+            <ol class="flow__track" aria-label="Bir sorunun SkyGuide AI içindeki yolu">
+                <li class="flow__end">Soru</li>
+                <li class="flow__link" aria-hidden="true"><span></span></li>
+                <li class="flow__node"><b>Yönlendirme</b><small>Belgelere mi internete mi?</small></li>
+                <li class="flow__link" aria-hidden="true"><span></span></li>
+                <li class="flow__fork">
+                    <span class="flow__node"><b>Belgeler</b><small>En ilgili altı parça</small></span>
+                    <span class="flow__node flow__node--alt"><b>Web araması</b><small>Belgeler yetmezse</small></span>
+                </li>
+                <li class="flow__link" aria-hidden="true"><span></span></li>
+                <li class="flow__node"><b>Cevap yazımı</b><small>Yalnızca bulunan bilgiyle</small></li>
+                <li class="flow__link" aria-hidden="true"><span></span></li>
+                <li class="flow__node flow__node--check"><b>Denetim</b><small>Uydurma mı, soruyu karşılıyor mu?</small><em>En fazla 3 deneme</em></li>
+                <li class="flow__link" aria-hidden="true"><span></span></li>
+                <li class="flow__end flow__end--out">Cevap</li>
+            </ol>
+        </div>
+
+        <div class="grid steps">
+            <div class="step span-4">
+                <h3>Önce belgelere bakar</h3>
+                <p>Soru havacılıkla ilgiliyse cevabı altı kaynak belgenin içinde arar.</p>
+            </div>
+            <div class="step span-4">
+                <h3>Eksik kalırsa internete çıkar</h3>
+                <p>Belgelerde yeterli bilgi yoksa web araması yapar ve sonuçları cevaba katar.</p>
+            </div>
+            <div class="step span-4">
+                <h3>Cevabı iki kez denetler</h3>
+                <p>Bilginin kaynağa dayandığını ve sorunu gerçekten karşıladığını kontrol eder.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Footer {
+    <!-- 4. Kapanış ve alt bilgi -->
+    <footer class="closing section--light" id="iletisim" aria-labelledby="close-h">
+        <div class="wrap">
+            <div class="closing__cta">
+                <h2 id="close-h">İlk sorunu SkyGuide AI'a sor. <span class="muted">Sohbet geçmişin hesabında saklanır.</span></h2>
+                <a class="btn btn--primary btn--xl" href="@mainHref">@mainLabel</a>
+            </div>
+            <div class="closing__links">
+                <div class="grid">
+                    <div class="span-6">
+                        <a class="logo" href="#top">
+                            <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M3 18 C 7 6, 17 6, 21 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                                <circle cx="21" cy="18" r="2.2" fill="var(--accent)" />
+                            </svg>
+                            Avialedge
+                        </a>
+                        <p class="closing__lede">Pilot adayları için havacılık bilgi platformu.</p>
+                    </div>
+                    <div class="span-3 start-7 closing__col">
+                        <h3>Sayfa</h3>
+                        <ul>
+                            <li><a class="link" href="#kaynaklar">Kaynaklar</a></li>
+                            <li><a class="link" href="#nasil">Nasıl çalışır</a></li>
+                        </ul>
+                    </div>
+                    <div class="span-3 closing__col">
+                        <h3>Hesap</h3>
+                        <ul>
+                            @if (isSignedIn)
+                            {
+                                <li><a class="link" asp-controller="Chatbot" asp-action="Index">Sohbetlerim</a></li>
+                            }
+                            else
+                            {
+                                <li><a class="link" asp-controller="Account" asp-action="Login">Giriş yap</a></li>
+                                <li><a class="link" asp-controller="Account" asp-action="Register">Kayıt ol</a></li>
+                            }
+                        </ul>
+                    </div>
+                </div>
+                <div class="closing__legal">© @DateTime.Now.Year Avialedge</div>
+            </div>
+        </div>
+    </footer>
+}
