@@ -30,3 +30,6 @@ venv/
 .DS_Store
 Thumbs.db
 *.db
+
+# Gizlilik taahhüdü olan belge: yalnızca yerelde tutulur, depoya girmez
+SkyGuideProject/data/clean_Psikometrik_Test_Bilgilendirme_Dok*.txt
